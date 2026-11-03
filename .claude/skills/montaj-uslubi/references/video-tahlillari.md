@@ -115,3 +115,4 @@ Gapiruvchi: oq ko'ylak, mikrofon, kreslo, jigarrang reyka devor + o'simlik soyas
 Har yangi edit yoki yangi namuna videodan keyin shu yerga qisqa yozuv qo'sh (sana — nima — natija).
 
 - 2026-11-02 — Dastlabki 5 namuna tahlil qilindi, skill yaratildi.
+- 2026-11-03 — Alistar o'z reels'i ("reklamaga pul havoga", 59 s) tahlil qilindi. Xatolar: qora fonli to'liq ekran kartalar 4–7 s davomida gapiruvchisiz va mayda o'qib bo'lmaydigan matn bilan; statik stok foto 7 s; 4+ shrift oilasi; qizil matn jigarrang kurtka ustida (kontrast past); subtitrda og'zaki imlo ("puliz", "ko'rganmiza"); oxirida 1 s qora sukut; 720p/59.94fps, −15.9 LUFS. Qoida: to'liq ekran kartada matn ≥ 44 px va ≤ 3 s; qizil matn faqat pill ichida (oq matn qizil fonda); stok o'rniga o'z kadrlari/skrinlar; ishonch uchun aniq raqam + keys kartasi (T6).
