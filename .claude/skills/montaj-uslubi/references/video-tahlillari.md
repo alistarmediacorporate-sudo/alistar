@@ -1,6 +1,6 @@
 # Namuna videolar tahlili
 
-Barcha 5 video: 720×1280 (9:16), 30 fps, H.264 + AAC, integrated loudness −14.1…−14.3 LUFS.
+Barcha 8 video: 720×1280 (9:16), 30 fps, H.264 + AAC, integrated loudness −14.1…−14.4 LUFS.
 Kontakt-varaqlar: `kadrlar/` papkasida (vaqt belgisi har kadrda sariq).
 
 ---
@@ -99,6 +99,63 @@ Gapiruvchi: oq ko'ylak, mikrofon, kreslo, jigarrang reyka devor + o'simlik soyas
 
 ---
 
+## v6 — "Glass 3D" kinematik, inglizcha biznes (8 s) — `kadrlar/v6-glass-3d.jpg`
+
+Gapiruvchi: to'q ko'k sviter, bej shim, baland stul, **to'q ko'k studiya fon** (monoxrom). 7 kesim / 8 s (≈1.0 s!) — eng tez ritm. −14.4 LUFS.
+
+| Vaqt | Nima bo'ladi |
+|---|---|
+| 0.0–2.0 | Odam **ortida** baland yumaloq burchakli **ko'k shisha panel** (telefon ekraniga o'xshash, yuqorida "Dynamic Island" pill). Ichida "You are" (ingichka) + "**Growing**" (qalin), ustida yozma ikonka. Panel atrofida suzuvchi 3D shisha ikonkalar (✓ belgili tile, ↗ pill) — sekin parallaks. |
+| 2.0–3.4 | To'liq ekran **qora cutaway**: markazda 3D shisha kvadrat ikonka, ichida strelka **→ dan ↘ ga buriladi**, rang oqdan **qizilga**; orqada qizil neon iz (light streak) o'tadi. Ostida "Your profits aren't" — so'zma-so'z. |
+| 3.4–5.0 | **Yashil sahna**: 3D "mox shari" (moss sphere) shisha halqa ichida, yuqorida "More customers mean / more *tasks*" — *tasks* **sariq-yashil kursiv yozma**. Sariq piksel-kvadratchalar uchadi. |
+| 5.0–5.8 | Bir lahzaga **kulrang (desaturatsiya)** → rang qaytadi, shar atrofida o'nlab **vazifa kartalari** ("Update CRM", "Generate Report", "High/Medium/Low" pilllari bilan) uchib kelib orbitada joylashadi — "tartibsizlik" hissi. |
+| 6.0–6.5 | Gapiruvchiga qaytish **to'liq kadr blur → aniq** (focus pull, 6–8 kadr). |
+| 6.5–8.0 | "more operational" (ingichka) + "**costs**" (gigant qalin, oq) bosh tepasida; chap tomonda oq doira ichida **3D pul emoji** pufakchasi (fikr bulutchasi). |
+
+**O'rganildi**: tushuncha uchun 3D metafora-ob'ekt (strelka = foyda, shar = biznes, kartalar = vazifalar); ingichka + qalin + kursiv-rangli so'z kombinatsiyasi; har sahnaga o'z rang dunyosi (ko'k → qora-qizil → yashil → ko'k); focus-pull bilan gapiruvchiga qaytish.
+
+---
+
+## v7 — Arabcha sariq-qora kinetik, "personal brand" (35 s) — `kadrlar/v7-arab-kinetik.jpg`, `kadrlar/v7-yaqin.jpg`
+
+Gapiruvchi: krem ko'ylak, **sariq stul**, butunlay **qora fon** (bitta yorug'lik). Aksent: **sariq (#F2B705 atrofida)** = stul rangi. Kam kesim (6), ritmni grafika beradi. −14.2 LUFS, LRA 1.9 (juda tekis).
+
+- **Doimiy brend belgisi**: yuqori-o'ngda kanal logotipi (sariq yulduzcha + "بيرسونال براند"), yuqori-chapda "963" — butun video davomida (watermark).
+- **Matn bosh tepasida** (yuzdan yuqori), arabcha qalin sans, kalit so'z **sariq**, qolgani oq; ba'zan 2 qatorli **egilgan/qiyshiq** (−8°) joylashuv ("حتقدر تبيعه؟").
+- **2–2.5 s**: matn **dizayn-dastur tanlov ramkasi** ichida paydo bo'ladi (burchak tutqichlari + kursor-ruchka) — "yaratilyapti" hissi.
+- **5–6.5 s**: **ikkinchi odam** (mashhur misol) xuddi shu qora fonda gapiruvchi o'rniga **kesib qo'yilgan** — bir xil kompozitsiya, "aytilgan odam"ni ko'rsatish.
+- **7 s**: kalit so'z yonida **sariq chaqmoq-yulduz chizig'i** (flourish) chiziladi.
+- **Harf cho'zilishi** (arabcha kashida): "بيـــــع", "شـــغلك" — so'z ichidagi chiziq animatsiya bilan uzayadi. Lotin uchun moslash: so'z ostidagi chiziq yoki bitta harf kengayadi.
+- **12 s**: to'liq ekran **sariq karta**, matn **yoy bo'ylab egilgan** (curved text), so'ng karta **vertikal ikkiga bo'linib** suriladi → to'q ko'k sahna ochiladi.
+- **13–17 s**: to'q ko'k fon, **emoji-avatar** (😎) shisha kartada, ✓ belgisi, chap-yuqorida neon halqali avatar; kamera yaqinlashadi, pastda **layk hisoblagichi ♡ 2988 → 3413 → 3869 → 4325** tez o'sadi.
+- **17–22 s**: gapiruvchiga qaytadi, bo'sh joyda oq **qog'oz samolyot/kursor** uchib "بيرسونال براند" yozuvini olib keladi.
+- **22.5–25.5 s**: **portfolio devori** — 3×3 reels muqovalari ketma-ket paydo bo'ladi, fon qizil-ko'k blur, kamera sekin suzadi (social proof).
+- **26–27 s**: oq fon, telefon-karta ichida **yonayotgan qog'oz/pul** (salbiy metafora).
+- **27–28 s**: oq fon, **tanlov ramkasi** chiziladi → ichida matn yoziladi.
+- **28.5–34 s**: gapiruvchi, matnlar bosh tepasida, "PERSONAL BRANDING" (ingliz, sariq/oq UPPERCASE) — CTA "تواصل معنا" (biz bilan bog'laning).
+
+**O'rganildi**: kiyim/mebel rangidan aksent (sariq stul → sariq matn); qora fon = har qanday grafika toza o'qiladi; doimiy kanal belgisi; hisoblagich + emoji = "o'sish" hissi; portfolio devori bilan ishonch; matnni bosh tepasiga qo'yish (yuz va tana bo'sh qoladi).
+
+---
+
+## v8 — Studiya + shisha arka, issiq qizil-oltin (37 s) — `kadrlar/v8-studio-glass.jpg`, `kadrlar/v8-yaqin.jpg`
+
+Gapiruvchi: oq ko'ylak, qora shim, **issiq qizil-qorong'i lounge studiya** (lampa, jalyuzi, qizil gullar). **2 kamera**: wide (o'tirgan to'liq) ↔ medium close-up. 8 kesim (~4 s). −14.1 LUFS.
+
+- **Matn**: arabcha, **oltin-sariq glow** (to'q sariq gradient + yumshoq yorug'lik) sarlavha + ostida **kulrang ingichka** qator — 2 qatorli blok kadr **tepasida**. Kulrang qator **"yozilib"** chiqadi (stroke write-on).
+- **Pastda katta oltin so'z** ("متعرفنا") tizzalar balandligida, glow bilan.
+- **Shisha arka (arch)**: tepasi yumaloq vertikal shaffof shisha panel odamning pastki yarmida/oldida turadi, ichida oltin matnlar ("هوية بصريه", "ادارة") — matn chetlari arka ichida kesiladi (mask).
+- **Yon vertikal matn**: chap/o'ng chetda 90° burilgan gigant oq so'z ("محتوى") shisha arka ichida, chetdan kirib-chiqadi.
+- **Suzuvchi UI kartalar** (oldingi plan, blur, chuqurlik): chet-burchaklardan to'q sariq yoki qizil shisha kartalar (audio player, progress "17%", yuklab olish tugmasi) qiyshiq holda o'tib ketadi — **foreground parallaks**.
+- **Close-up**da yorqin qizil diagonal "lenta"lar chetdan o'tadi, matn **ko'k-oq "ice" glow** yoki **qizil "TVC"** bilan — so'zlar blur dan aniqlashadi.
+- **28–29.5 s**: **BTS kadr** — kamera orqaga tortiladi, softbokslar, kamera, chiroq ko'rinadi (professional ishlab chiqarish isboti).
+- **30–35 s**: close-up, **agentlik logotipi ko'krak oldida** (3D qizil spiral + "WONDERFUL WORLD") — logo suzib turadi.
+- **35–37 s**: **oq flash** bilan oq end-card, markazda logo.
+
+**O'rganildi**: muhit ranglaridan palitra (qizil + oltin lampa yorug'ligi); shisha arka = matn uchun "sahna"; oldingi plandagi blur kartalar chuqurlik beradi; ikki kamera almashinuvi; BTS kadr ishonch uchun; oq end-card logo bilan.
+
+---
+
 ## Umumiy xulosa (barcha videolar)
 
 1. Matn ierarxiyasi doim 3 darajali: **kichik pill (kontekst) → GIGANT kalit so'z → kichik izoh**.
@@ -107,6 +164,9 @@ Gapiruvchi: oq ko'ylak, mikrofon, kreslo, jigarrang reyka devor + o'simlik soyas
 4. Ritm 2–4 s; to'liq ekran UI cutaway 2–5 s.
 5. Ovoz −14 LUFS.
 6. Oxiri: CTA (izoh/obuna) yoki agentlik logosi.
+7. (v6–v8) Palitra sahna muhitidan olinadi: stul, lampa, fon rangi = aksent. Fon qanchalik toza/qorong'i bo'lsa, grafika shunchalik ko'p bo'lishi mumkin.
+8. (v6–v8) Matn ko'pincha **bosh tepasida** yoki odam ortida — tana va yuz bo'sh.
+9. (v6–v8) Chuqurlik: oldingi planda blur kartalar, orqada shisha panel, o'rtada odam — 3 qatlam.
 
 ---
 
@@ -116,3 +176,4 @@ Har yangi edit yoki yangi namuna videodan keyin shu yerga qisqa yozuv qo'sh (san
 
 - 2026-11-02 — Dastlabki 5 namuna tahlil qilindi, skill yaratildi.
 - 2026-11-03 — Alistar o'z reels'i ("reklamaga pul havoga", 59 s) tahlil qilindi. Xatolar: qora fonli to'liq ekran kartalar 4–7 s davomida gapiruvchisiz va mayda o'qib bo'lmaydigan matn bilan; statik stok foto 7 s; 4+ shrift oilasi; qizil matn jigarrang kurtka ustida (kontrast past); subtitrda og'zaki imlo ("puliz", "ko'rganmiza"); oxirida 1 s qora sukut; 720p/59.94fps, −15.9 LUFS. Qoida: to'liq ekran kartada matn ≥ 44 px va ≤ 3 s; qizil matn faqat pill ichida (oq matn qizil fonda); stok o'rniga o'z kadrlari/skrinlar; ishonch uchun aniq raqam + keys kartasi (T6).
+- 2026-11-04 — 3 yangi namuna (v6 glass 3D, v7 arabcha sariq-qora, v8 studiya + shisha arka) tahlil qilindi: F/G/H uslublari va T20–T35 texnikalari qo'shildi.

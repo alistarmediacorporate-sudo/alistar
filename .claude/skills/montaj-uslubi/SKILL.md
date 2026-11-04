@@ -5,7 +5,7 @@ description: Alistar montaj uslubi — vertikal (9:16) Reels/Shorts/TikTok "talk
 
 # Alistar montaj uslubi (9:16 talking-head)
 
-Bu skill 5 ta namuna videodan o'rganilgan. Batafsil tahlil: `references/video-tahlillari.md`.
+Bu skill 8 ta namuna videodan o'rganilgan. Batafsil tahlil: `references/video-tahlillari.md`.
 Har bir texnikaning parametrlari va qurish retsepti: `references/texnikalar.md`.
 Kadrlardan vizual namuna: `references/kadrlar/*.jpg` (har doim kerakli uslubning rasmini ochib ko'r).
 
@@ -29,14 +29,17 @@ Kadrlardan vizual namuna: `references/kadrlar/*.jpg` (har doim kerakli uslubning
 | Podkast, intervyu, hikoya, "kimlar bilan ishladim" | **C. Podkast + B-roll** — tor (condensed) UPPERCASE 1–2 so'zli subtitr + burchakda PiP B-roll | v5 |
 | Klinika/xizmat reklamasi, arab/xalqaro mijoz, "oldin-keyin" | **D. Virtual studiya** — green screen → 3D sahna, neon matn, progress HUD | v1, v2 |
 | Agentlik portfolio / showreel oxiri | **E. Logo sting** — 365 Full Service logo animatsiyasi (2–6 s) | v1 oxiri |
+| Biznes/tadbirkorlik g'oyasi, qisqa (8–20 s), xalqaro/premium | **F. Glass 3D kinematik** — monoxrom fon, odam ortida shisha panel, 3D metafora-ikonka cutawaylar, har sahna o'z rangida, ~1 s ritm | v6 |
+| Shaxsiy brend, "nega sotolmaysan", ekspert reels, qora/qorong'i fon | **G. Sariq-qora kinetik** — matn bosh tepasida, aksent = mebel/kiyim rangi, doimiy kanal belgisi, hisoblagich, portfolio devori | v7 |
+| Agentlik/xizmat taqdimoti, studiya, iliq muhit | **H. Studiya + shisha arka** — oltin glow matn, shisha arka, oldingi plan blur kartalar, 2 kamera, BTS kadr, oq end-card logo | v8 |
 
 Uslublarni aralashtirish mumkin, lekin **bitta videoda bitta asosiy shrift oilasi va bitta aksent rang** bo'lsin.
-Palitra qoidasi: aksent rang = gapiruvchi kiyimining rangi yoki uning komplementi (v3: qizil kostyum → sariq aksent; v4: bordo kostyum → bordo aksent; v5: oq/jigarrang → oq matn, sariq faqat 1–2 joyda).
+Palitra qoidasi: aksent rang = gapiruvchi kiyimining rangi yoki uning komplementi (v3: qizil kostyum → sariq aksent; v4: bordo kostyum → bordo aksent; v5: oq/jigarrang → oq matn, sariq faqat 1–2 joyda; v7: sariq stul → sariq matn; v8: qizil studiya + lampa → oltin matn, qizil aksent; v6: ko'k fon → ko'k panel, cutawaylar o'z rangida).
 
 ## 3. Ritm (namunalardan o'lchangan)
 
 - **Hook ≤ 1.5 s**: birinchi kadrda allaqachon animatsion katta matn bo'lsin (v5: "MEN BIRGA" harflar sochilib yig'iladi; v3: "MAN" keng trekingdan yig'iladi). Sukut yoki bo'sh kadr bilan boshlama.
-- **Vizual o'zgarish har 2–4 s** (v3: 23 ta kesim / 57 s ≈ 2.5 s; v4: 18 / 48 s ≈ 2.7 s). O'zgarish = kesim, punch-in, to'liq ekranli grafika yoki yangi matn bloki.
+- **Vizual o'zgarish har 2–4 s** (v3: 23 ta kesim / 57 s ≈ 2.5 s; v4: 18 / 48 s ≈ 2.7 s; F uslubi (v6) — har ~1 s, faqat qisqa videoda). O'zgarish = kesim, punch-in, to'liq ekranli grafika yoki yangi matn bloki.
 - **Matn so'z-so'z** chiqadi, gapiruvchining ovoziga ±2 kadr aniqlikda.
 - **To'liq ekranli grafika (cutaway)**: 2–5 s, har 10–15 s da bittadan, gapiruvchi ovozi davom etadi.
 - **Kuchli punch-in** (wide → close, ~1.6–2×) faqat urg'uli gapda; oddiy jump-cut da 1.15–1.25×.
@@ -61,9 +64,23 @@ Palitra qoidasi: aksent rang = gapiruvchi kiyimining rangi yoki uning komplement
 | Joy/muhit haqida, "har kuni" | **T14 B-roll + shisha kartochka** (masalan, kalendar "HAR KUNI stabil kontent") |
 | Before/after, VFX ko'rsatish | **T15 Wipe-oldin/keyin**, **T16 Progress HUD 0→100%** |
 | Shaxsiy brend / CTA | **T17 Obuna stikeri**: avatar + @username + "obuna" tugma pop, kursor bosadi |
-| Video oxiri (agentlik) | **T18 Logo sting** |
+| Video oxiri (agentlik) | **T18 Logo sting** (qorong'i brend) yoki **T35 Ko'krak oldi logo + oq end-card** (yorug' brend) |
+| Video boshidagi asosiy da'vo | **T20 Odam ortidagi shisha panel** |
+| Ijobiy/salbiy burilish ("foyda tushyapti") | **T21 3D ikonka-metafora cutaway** |
+| Murakkablik, "ko'p ish/ko'p muammo" | **T22 3D ob'ekt + orbita kartalar** |
+| Cutaway dan gapiruvchiga qaytish | **T23 Focus-pull** |
+| Ikki qismli ibora ("ko'proq *xarajat*") | **T24 Aralash vaznli so'z jufti** (+ emoji pufakcha) |
+| Seriya/kanal kontenti | **T25 Doimiy kanal belgisi** |
+| Qisqa urg'uli ibora ("chunki oddiy…") | **T26 Rangli karta + egilgan matn + bo'linish** |
+| Layk, mashhurlik, natija o'sishi | **T27 Layk hisoblagich kartasi** |
+| "Biz ko'p loyiha qildik", ishonch | **T28 Portfolio devori** (Alistar ishlaridan) |
+| Dizayn/yaratish jarayoni, "pul yonyapti" | **T29 Tanlov ramkasi / yonayotgan qog'oz** |
+| Eng kuchli 1 so'z | **T30 Chaqmoq-flourish / cho'ziluvchi so'z** |
+| Xizmatlar ro'yxati | **T31 Shisha arka + yon vertikal matn**, **T32 Oltin glow sarlavha** |
+| Chuqurlik, premium his | **T33 Oldingi plan blur kartalar** |
+| Ikki kamera bo'lsa / agentlik reklamasi | **T34 Ikki kamera + BTS kadr** |
 
-Cheklovlar: bir vaqtda ekranda ≤ 3 ta matn qatlami; yuz hech qachon matn bilan yopilmaydi (matn ko'krak/bel balandligida yoki odam ortida); bitta texnika ketma-ket 3 martadan ortiq takrorlanmasin — almashtir.
+Cheklovlar: bir vaqtda ekranda ≤ 3 ta matn qatlami; yuz hech qachon matn bilan yopilmaydi (matn ko'krak/bel balandligida, bosh tepasida yoki odam ortida); bitta texnika ketma-ket 3 martadan ortiq takrorlanmasin — almashtir.
 
 ## 5. Takomillashtirish (namunalardan ham yaxshiroq qilish)
 

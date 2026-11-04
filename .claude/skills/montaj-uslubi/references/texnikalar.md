@@ -10,6 +10,8 @@ Shriftlar (namunalarga eng yaqin, bepul):
 - Tor condensed UPPERCASE (v5, v3 "CHUNKI"): **Bebas Neue / Anton / Oswald SemiBold**
 - Kursiv yozma (v5 "ishlagan"): **Playfair Display Italic** (emotsional subtitr), **Great Vibes** (bezak)
 - Kichik izoh qator: shu oilaning Medium/Regular
+- Ingichka + qalin juftlik (v6): **Inter Light + Inter Black** yoki **SF Pro Display**'ga yaqin **Manrope**
+- Arabcha (v7, v8 — arab mijozlar uchun): **Cairo Black / Tajawal ExtraBold** (sarlavha), **IBM Plex Sans Arabic Light** (izoh)
 
 ---
 
@@ -95,6 +97,88 @@ Qora fon (#0B0A0F), aksent qizil. Ikki nuqta → bitta → radar halqalari (3–
 
 ---
 
+## T20 — Odam ortidagi shisha panel (v6)
+- Baland yumaloq burchakli panel (kenglik 62–70%, balandlik 55–65%, radius 80–100), odam **ortida** (alfa-maska kerak, T3 dagi kabi).
+- Fon: aksent gradient (ko'k #2F6BFF → #0B1E4A), 1.5px oq 35% chegara, ichki yuqori glare (oq 25% → 0).
+- Ichida: ingichka qator 56–64 px (Light) + **qalin so'z** 120–150 px; ustida yozma/line ikonka.
+- Atrofida 2–3 ta **suzuvchi 3D shisha ikonka** (✓ tile, ↗ pill), har biri o'z tezligida y ±12 px sinus suzadi.
+- Kirish: panel scaleY 0.6→1 + opacity (12 kadr, easeOutExpo), so'zlar 4 kadr oraliqda.
+Ishlatish: video boshidagi asosiy da'vo / sarlavha ("Siz o'syapsiz", "Biznesingiz…").
+
+## T21 — 3D ikonka-metafora cutaway (v6)
+- To'liq ekran qorong'i fon (#0A0A0F) + rangli **neon iz** (light streak) orqadan diagonal o'tadi.
+- Markazda 3D shisha kvadrat (380–420 px, radius 90), ichida ikonka. **Ikonka ma'noni o'zgartiradi**: → (oq) dan ↘ (qizil) ga buriladi = "foyda tushmoqda"; ↗ (yashil) = o'sish.
+- Ostida 40–48 px so'zma-so'z gap ("Foydangiz esa…").
+- 1–1.5 s, kirish: z-push (scale 0.85→1) + motion blur.
+Ishlatish: salbiy/ijobiy burilish, "lekin natija yo'q" kabi gaplar.
+
+## T22 — 3D qahramon-ob'ekt + orbita kartalar (v6)
+- Rangli to'liq ekran sahna (masalan yashil #9DBB5A gradient), markazda 3D ob'ekt (shar, telefon, quti) shisha halqa ichida, sekin aylanadi.
+- Yuqorida 2 qatorli gap, kalit so'z **kursiv yozma, boshqa rangda** (sariq-yashil) — T24.
+- Keyin 8–15 ta **kichik vazifa kartalari** (oq/yashil shisha, ichida status pill "High/Medium/Low" + matn) chetdan uchib kelib orbitaga o'tiradi, 2 kadr oraliqda. Bir lahzaga (4 kadr) butun kadr desaturatsiya — "og'irlik" hissi.
+- 2–3 s.
+Ishlatish: "ko'proq mijoz = ko'proq ish/tartibsizlik", murakkablikni ko'rsatish.
+
+## T23 — Focus-pull qaytish
+Cutaway dan gapiruvchiga qaytishda butun kadr gaussian blur 40→0 (6–8 kadr) + scale 1.04→1. Oddiy kesimdan yumshoqroq, premium his.
+
+## T24 — Aralash vaznli so'z jufti
+- Ingichka kichik qator (Light, 44–56 px) + **gigant qalin so'z** (Black, 150–200 px) — v6 "more operational / **costs**".
+- Yoki kalit so'z **kursiv yozma shriftda va aksent rangda** ("more *tasks*") — boshqa so'zlar oq sans.
+- Yoniga ixtiyoriy **fikr pufakchasi**: oq doira (110 px) ichida 3D emoji (💸, 🔥, 📈), 2 ta kichik doira dumcha bilan.
+- Joy: bosh tepasida (kadr yuqori 18–30%).
+
+## T25 — Doimiy kanal belgisi (v7)
+Yuqori burchaklarda kichik (kenglik ≤ 22%) kanal logosi / seriya nomi + raqam (epizod, "963"). Butun video davomida, 85–100% shaffoflik. IG profil tugmalari bilan to'qnashmasligi uchun yuqori 4–9% oralig'ida.
+
+## T26 — Rangli karta + egilgan matn + bo'linish (v7)
+- To'liq ekran aksent karta (sariq #F2B705, yengil radial gradient), matn **yoy bo'ylab** (radius ~900 px) qora qalin 110–130 px.
+- Chiqish: karta **vertikal ikkiga bo'linib** chap/o'ngga suriladi (10 kadr, easeInOutCubic), ortida keyingi sahna.
+- 0.8–1.2 s. "Chunki oddiy…" kabi qisqa urg'uli ibora uchun.
+
+## T27 — Layk/obunachi hisoblagich kartasi (v7)
+- To'q ko'k fon, shisha karta (radius 40), ichida 3D emoji yoki avatar + ko'k ✓, chap-yuqorida neon halqali (pushti→ko'k) avatar.
+- Kamera sekin push-in 1.0→1.25 (2 s), pastda **♡ 2988 → 4325** hisoblagich (raqamlar tez, oxirida sekinlashadi, easeOutCubic), har o'zgarishda tick SFX.
+Ishlatish: "mashhur bo'ldi", "layklar oshdi", natija.
+
+## T28 — Portfolio devori (v7)
+- 3×3 (yoki 3×4) vertikal reels muqovalari, oraliq 24 px, radius 12, fon — muqovalardan olingan rang blur.
+- Muqovalar ketma-ket paydo bo'ladi (3 kadr oraliq, scale 0.9→1 + opacity), kamera sekin diagonal suzadi va 1.0→1.08 kattalashadi.
+- 2.5–3 s. Agentlik ishlari, "biz shuncha loyiha qildik" — **Alistar o'z reelslari bilan**.
+
+## T29 — Dizayn-dastur tanlov ramkasi (v7)
+- Oq yoki qora fonda 4 burchak tutqichli (8×8 px kvadratchalar) ingichka ramka **chiziladi** (8 kadr), so'ng ichida matn yozuv mashinkasi kabi chiqadi; yonida qalam/kursor.
+- Ishlatish: "biz yaratamiz", "brend quramiz" — dizayn jarayoni haqida gap.
+- Variant: oq fonda telefon-karta ichida **yonayotgan qog'oz/pul** (stok VFX overlay) — "pul yonyapti" metaforasi, 1–1.5 s.
+
+## T30 — Chaqmoq-flourish + cho'ziluvchi so'z (v7)
+- Kalit so'z yonida aksent rangli **chaqmoq-yulduz** chizig'i (stroke 6 px, 8 kadrda chiziladi, oxirida kichik sparkle).
+- Cho'zilish: arabchada kashida; **o'zbek lotinida** — so'z ostidagi aksent chiziq yoki so'zning oxirgi harfi scaleX 1→1.6 (10 kadr) bilan "uzayadi" ("ko'p**pp**"). Haddan oshirma — videoda 1–2 marta.
+
+## T31 — Shisha arka + yon vertikal matn (v8)
+- Odamning pastki yarmi oldida **arka shaklli shisha panel** (tepasi yarim doira, kenglik 55–65%, oq 8–12% + blur 20 px + 1 px oq 30% chegara).
+- Ichida 2 qatorli matn: **oltin glow** sarlavha (gradient #FFD27A → #F29A2E, glow 0 0 24px #F29A2E80) + kulrang ingichka izoh; matn arka chegarasida maskalanadi.
+- Kadr chetida ikkinchi arka ichida **90° burilgan gigant oq so'z** (200+ px) chetdan kirib chiqadi.
+- Ishlatish: xizmatlar ro'yxati ("vizual identifikatsiya", "kontent", "boshqaruv") — har biri navbatma-navbat.
+
+## T32 — Oltin glow sarlavha + write-on izoh (v8)
+Kadr tepasida (yuqori 6–16%) 2 qator: sarlavha 64–76 px oltin glow, izoh 48–56 px kulrang-oq **ingichka**, stroke write-on (o'ngdan chapga arabcha / chapdan o'ngga lotin, 12–16 kadr). Lampa/iliq yorug'likli studiya uchun.
+
+## T33 — Oldingi plan blur kartalar (foreground parallaks)
+- Kadr chetlaridan (pastki-chap, o'ng) **qiyshiq (8–20°) aksent shisha kartalar** (audio player, progress "17%", tugma) o'tib ketadi; ular **blur 6–12 px** (kamera fokusidan tashqarida) — chuqurlik.
+- Close-up da: chetdan diagonal aksent "lenta"lar (qizil) 0.4 s da o'tadi.
+- Bir vaqtda ≤ 2 karta, yuzga tegmaydi.
+
+## T34 — Ikki kamera + BTS kadr (v8)
+- Wide ↔ medium close-up har 3–5 s (ikki kamera yoki 1.6× crop). Urg'uli gap — close-up, ro'yxat/grafika — wide.
+- Video oxiriga yaqin 1.5–2 s **behind-the-scenes**: keng plan, softbokslar, kamera, chiroqlar ko'rinadi, kamera orqaga tortiladi (dolly-out). Professional ishlab chiqarish isboti — agentlik reklamasi uchun.
+
+## T35 — Ko'krak oldi logo + oq end-card (v8)
+- Yakuniy gapda logo (3D yoki shisha) ko'krak balandligida suzib turadi (y ±6 px), 3–5 s.
+- So'ng **oq flash** (4 kadr) → oq end-card, markazda logo + kichik shior, 1.5–2 s. T18 (qora sting) ga muqobil — yorug', iliq brend uchun.
+
+---
+
 ## ffmpeg retseptlari
 
 ```bash
@@ -130,6 +214,8 @@ Har texnika = bitta komponent, props: `text`, `accent`, `startFrame`, `durationI
 - `<StatCard type="gauge|counter|line" value={62} labels={[...]} />`
 - `<NameTitle name="ALIMA OYBEKOVNA" photo="..." />`
 - `<PipBroll src="..." />`, `<FollowSticker avatar="..." username="halida_me" />`
+- `<GlassPanelBehind title="Growing" pre="You are" />`, `<IconMetaphor from="→" to="↘" color="#FF2D55" />`, `<HeroOrbit object="sphere.glb" cards={[...]} />`
+- `<LikeCounter from={2988} to={4325} />`, `<PortfolioWall thumbs={[...]} />`, `<SelectionBox text="..." />`, `<GlassArch lines={[...]} sideWord="kontent" />`
 - `<WordCaptions words={[{text,start,end,emphasis}]} style="condensed|serif-italic|grotesk" />`
 Transkript → `words[]` (Whisper word timestamps) → har so'z uchun `emphasis` ni 4-bo'lim qoidalariga ko'ra belgila.
 Remotion qurilishi uchun `remotion:remotion-best-practices`, `remotion:remotion-captions` skillarini yukla.
