@@ -484,7 +484,7 @@ def specs():
         text=dict(L=L(["Xush", "kelibsiz!"], 72), x=256, y=88, anim=lambda u: T_hopseq(u, 0.05, 0.035, 18)))
 
     # 06 Omin — dua, slowly turning light rays
-    sp = pose("p01_omin", 360)
+    sp = pose("p01_omin", 385)
     S["06_omin"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_breathe(u)),
         back=[ray_layer(256, 330, 16, 60, 300, SKY, 70, 8), glow_layer(256, 300, 220, WHITE, 70)],
@@ -492,15 +492,15 @@ def specs():
         text=dict(L=L("Omin", 104), x=256, y=78, anim=lambda u: T_float(u, 5)))
 
     # 07 Alhamdulillah
-    sp = pose("p02_alhamdulillah", 360)
+    sp = pose("p02_alhamdulillah", 385)
     S["07_alhamdulillah"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_breathe(u)),
         back=[glow_layer(256, 330, 240, SKY, 120)],
         front=[layer(lambda fx, u: fx_sparkles(fx, u, [(100, 250), (410, 240), (90, 420), (430, 420)], WHITE, 12))],
-        text=dict(L=L("Alhamdulillah", 70, 490), x=256, y=74, anim=lambda u: T_wave(u, 5, 1, 0.35)))
+        text=dict(L=L("Alhamdulillah", 70, 470), x=256, y=74, anim=lambda u: T_wave(u, 5, 1, 0.35)))
 
     # 08 Insha Alloh
-    sp = pose("p03_insha", 360)
+    sp = pose("p03_insha", 380)
     S["08_insha_alloh"] = dict(
         char=dict(sprite=sp, x=262, y=506, motion=lambda u: M_sway(u, 8, 1.5)),
         back=[glow_layer(256, 330, 230, BLUE_L, 80)],
@@ -508,7 +508,7 @@ def specs():
         text=dict(L=L("Insha Alloh", 80), x=256, y=70, anim=lambda u: T_wave(u, 6, 1, 0.45)))
 
     # 09 Masha Alloh — amazed, stars popping
-    sp = pose("p04_masha", 360)
+    sp = pose("p04_masha", 385)
     S["09_masha_alloh"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_wiggle(u, 2.5, 4, 5)),
         back=[layer(lambda fx, u: fx_burst(fx, u, 256, 300, 10, 100, 230, 2, ORANGE, seed=4, kind="sparkle"))],
@@ -516,7 +516,7 @@ def specs():
         text=dict(L=L("Masha Alloh!", 76), x=256, y=70, anim=lambda u: T_beat(u, (0.0, 0.5), 0.2)))
 
     # 10 Barakalloh — polite bow
-    sp = pose("p05_baraka", 360)
+    sp = pose("p05_baraka", 385)
     S["10_barakalloh"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=M_bow),
         back=[ray_layer(256, 330, 12, 70, 280, WHITE, 40)],
@@ -524,7 +524,7 @@ def specs():
         text=dict(L=L("Barakalloh", 84), x=256, y=70, anim=lambda u: T_wave(u, 5, 1, 0.4)))
 
     # 11 Albatta — thumbs up + wink, bounce
-    sp = pose("p06_thumbsup", 360)
+    sp = pose("p06_thumbsup", 375)
     S["11_albatta"] = dict(
         char=dict(sprite=sp, x=262, y=506, motion=lambda u: M_bounce(u, 2, 22, 0.1)),
         back=[ray_layer(200, 260, 14, 40, 200, ORANGE, 60, 10, 2)],
@@ -532,7 +532,7 @@ def specs():
         text=dict(L=L("Albatta!", 96), x=256, y=78, anim=lambda u: T_hopseq(u, 0.1, 0.04, 16)))
 
     # 12 Xo'p bo'ladi — salute
-    sp = pose("p07_salute", 360)
+    sp = pose("p07_salute", 385)
     S["12_xop_boladi"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=M_attention),
         back=[glow_layer(256, 330, 230, BLUE_L, 80)],
@@ -568,7 +568,7 @@ def specs():
         text=dict(L=L(["Buyurtma", "qabul qilindi!"], 64), x=256, y=88, anim=lambda u: T_wave(u, 5, 1, 0.3)))
 
     # 16 Kutib turing... — watch, ticking clock, typing dots
-    sp = pose("p11_watch", 350)
+    sp = pose("p11_watch", 380)
 
     def kutib_anim(u):
         k = (int((u * 2 % 1.0) * 4) + 3) % 4   # 3,0,1,2 visible dots, twice per loop
@@ -613,14 +613,14 @@ def specs():
         text=dict(L=L(["Ishlaringizga", "omad!"], 68), x=256, y=86, anim=lambda u: T_wave(u, 6, 2)))
 
     # 20 Uzr — shy, sweat drop
-    sp = pose("p15_shy", 360)
+    sp = pose("p15_shy", 385)
     S["20_uzr"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_sway(u, 10, 2.0, 2)),
         front=[layer(lambda fx, u: fx_drop(fx, u, 345, 170))],
         text=dict(L=L("Uzr...", 104), x=256, y=76, anim=lambda u: T_float(u, 4)))
 
     # 21 Xayrli tong — morning tea in a piyola, rising sun rays
-    sp = pose("p16_tea", 350)
+    sp = pose("p16_tea", 380)
     S["21_xayrli_tong"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_breathe(u)),
         back=[ray_layer(256, 330, 14, 80, 300, ORANGE, 65, 9), glow_layer(256, 330, 220, ORANGE, 70)],
@@ -628,7 +628,7 @@ def specs():
         text=dict(L=L("Xayrli tong!", 82), x=256, y=72, anim=lambda u: T_wave(u, 5, 1, 0.4)))
 
     # 22 Xayrli tun — sleepy, moon, stars, Zzz
-    sp = pose("p17_night", 350)
+    sp = pose("p17_night", 380)
     S["22_xayrli_tun"] = dict(
         char=dict(sprite=sp, x=246, y=506, motion=lambda u: M_breathe(u)),
         back=[glow_layer(256, 330, 240, BLUE_D, 110),
@@ -649,7 +649,7 @@ def specs():
 
     # 24 Ma'qul — satisfied nod + check stamp
     if os.path.exists(os.path.join(POSES, "p19_maqul.webp")):
-        sp = pose("p19_maqul", 360)
+        sp = pose("p19_maqul", 385)
         S["24_maqul"] = dict(
             char=dict(sprite=sp, x=246, y=506, motion=lambda u: M_nod(u, (0.12, 0.3, 0.62, 0.8), 0.05)),
             back=[glow_layer(256, 330, 230, BLUE_L, 80)],
