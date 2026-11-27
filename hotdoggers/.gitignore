@@ -1,0 +1,5 @@
+node_modules/
+assets/clipA/
+assets/clipB/
+out/render.log
+out/video_silent.mp4

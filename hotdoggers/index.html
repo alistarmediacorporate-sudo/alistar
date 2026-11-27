@@ -1,0 +1,318 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Grad;src:url(node_modules/@fontsource/graduate/files/graduate-latin-400-normal.woff2)}
+@font-face{font-family:Alfa;src:url(node_modules/@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2)}
+@font-face{font-family:Rubik;font-weight:800;src:url(node_modules/@fontsource/rubik/files/rubik-latin-800-normal.woff2)}
+:root{--red:#C4343A;--dred:#8E1D22;--yel:#FDD038;--bun:#E3954F;--ink:#231F20;--cream:#FFF6E6}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--red)}
+.abs{position:absolute}
+.scene{position:absolute;inset:0;opacity:0}
+.full{position:absolute;inset:0}
+/* backgrounds */
+.rays{position:absolute;left:50%;top:50%;width:3600px;height:3600px;margin:-1800px 0 0 -1800px;
+  background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.10) 0deg 7.5deg,rgba(255,255,255,0) 7.5deg 15deg)}
+.redbg{background:radial-gradient(circle at 50% 45%,#E0454B 0%,#C4343A 45%,#7E191E 100%)}
+.halftone{position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.18) 2.2px,transparent 2.6px);background-size:22px 22px;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,transparent 30%,transparent 70%,#000 100%)}
+/* text styles */
+.stk{font-family:Grad;color:#fff;-webkit-text-stroke:14px var(--ink);paint-order:stroke fill;text-align:center;line-height:1.05;
+  text-shadow:0 10px 0 var(--ink)}
+.big{font-family:Alfa;color:var(--yel);-webkit-text-stroke:22px var(--ink);paint-order:stroke fill;text-align:center;line-height:.9;
+  text-shadow:0 18px 0 var(--ink)}
+.plate{background:var(--ink);color:#fff;font-family:Grad;border-radius:28px;padding:22px 38px;text-align:center;
+  box-shadow:0 0 0 8px #fff,0 0 0 16px var(--ink),0 18px 0 16px rgba(0,0,0,.35)}
+.pill{display:flex;align-items:center;gap:22px;background:var(--ink);color:#fff;font-family:Grad;font-size:62px;
+  border-radius:60px;padding:16px 40px 16px 20px;box-shadow:0 0 0 7px #fff,0 12px 0 7px rgba(0,0,0,.4)}
+.dot{width:64px;height:64px;border-radius:50%;border:6px solid #fff;flex:none}
+.cap{left:40px;right:40px;font-size:84px}
+img{display:block}
+</style></head>
+<body><div id="stage">
+
+<!-- ============ S1 HOOK ============ -->
+<div class="scene" id="s1" style="background:#151314">
+  <div class="full" id="s1flash" style="background:var(--red);opacity:0"></div>
+  <div class="abs" id="s1stripT" style="left:-200px;top:120px;width:1500px;height:110px;background:repeating-linear-gradient(-45deg,var(--yel) 0 60px,var(--ink) 60px 120px);border:8px solid var(--ink)"></div>
+  <div class="abs" id="s1stripB" style="left:-200px;top:1690px;width:1500px;height:110px;background:repeating-linear-gradient(-45deg,var(--yel) 0 60px,var(--ink) 60px 120px);border:8px solid var(--ink)"></div>
+  <svg class="abs" id="s1sign" style="left:290px;top:330px" width="500" height="450" viewBox="0 0 500 450">
+    <path d="M250 20 L480 420 L20 420 Z" fill="var(--yel)" stroke="#231F20" stroke-width="26" stroke-linejoin="round"/>
+    <rect x="228" y="150" width="44" height="150" rx="16" fill="#231F20"/><circle cx="250" cy="352" r="26" fill="#231F20"/>
+  </svg>
+  <div class="abs big" id="s1t1" style="left:0;right:0;top:830px;font-size:196px">DIQQAT!</div>
+  <div class="abs stk cap" id="s1t2" style="top:1180px;font-size:92px">Bu hot-dog<br><span style="color:var(--yel)">ekranga sig‘maydi!</span></div>
+</div>
+
+<!-- ============ S2 SLIDE + TAPE ============ -->
+<div class="scene redbg" id="s2">
+  <div class="rays" id="s2rays"></div><div class="halftone"></div>
+  <div class="abs stk cap" id="s2t1" style="top:250px;font-size:88px">Bu oddiy hot-dog<br><span style="color:var(--yel)">emas…</span></div>
+  <div class="abs stk cap" id="s2t2" style="top:250px;font-size:88px">u hali ham<br><span style="color:var(--yel)">davom etyapti…</span></div>
+  <img class="abs" id="s2dog" src="assets/long_main.png" style="top:560px;height:820px;filter:drop-shadow(0 30px 0 rgba(0,0,0,.35))">
+  <div class="abs" id="s2tape" style="left:-40px;top:1430px;width:1200px;height:150px;background:var(--yel);border-top:10px solid var(--ink);border-bottom:10px solid var(--ink);overflow:hidden">
+    <div class="abs" id="s2ticks" style="top:0;height:130px;width:6000px"></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:1620px;text-align:center">
+    <span class="plate" id="s2count" style="display:inline-block;font-size:120px;padding:10px 50px;min-width:520px">0 sm</span>
+  </div>
+</div>
+
+<!-- ============ S3 55 SM SLAM ============ -->
+<div class="scene redbg" id="s3">
+  <div class="rays" id="s3rays" style="background:repeating-conic-gradient(from 0deg,rgba(253,208,56,.22) 0deg 7.5deg,rgba(255,255,255,0) 7.5deg 15deg)"></div>
+  <svg class="abs" id="s3splat" style="left:0;top:0" width="1080" height="1920"></svg>
+  <div class="abs" id="s3num" style="left:0;right:0;top:300px;text-align:center">
+    <div class="big" style="font-size:520px">55</div>
+    <div class="big" style="font-size:210px;color:#fff;margin-top:-10px">SM</div>
+  </div>
+  <img class="abs" id="s3dog" src="assets/long_main.png" style="left:20px;top:1080px;width:1040px;filter:drop-shadow(0 26px 0 rgba(0,0,0,.35))">
+  <div class="abs" style="left:0;right:0;top:1560px;text-align:center"><span class="plate" id="s3p1" style="display:inline-block;font-size:76px">55 santimetrlik <span style="color:var(--yel)">AFSONA!</span></span></div>
+  <div class="abs stk" id="s3p2" style="left:0;right:0;top:1760px;font-size:64px">Yarim metrdan ham uzun!</div>
+</div>
+
+<!-- ============ S4a PHONES ============ -->
+<div class="scene redbg" id="s4a">
+  <div class="rays" id="s4rays"></div><div class="halftone"></div>
+  <img class="abs" id="s4dog" src="assets/long_main.png" style="left:0;top:0;width:1400px;transform-origin:0 0">
+  <div class="abs" id="s4phones" style="left:770px;top:150px;width:200px"></div>
+  <div class="abs" style="left:0;right:0;top:1610px;text-align:center"><span class="plate" id="s4cap" style="display:inline-block;font-size:70px;line-height:1.15">Telefoningizdan<br><span style="color:var(--yel);font-size:96px">3 BAROBAR UZUN!</span></span></div>
+</div>
+
+<!-- ============ S4b CHEESE PULL CLIP ============ -->
+<div class="scene" id="s4b" style="background:#000">
+  <img class="full" id="clipBbg" style="width:1080px;height:1920px;object-fit:cover;filter:blur(28px) brightness(.55) saturate(1.3);transform:scale(1.15)">
+  <div class="abs" id="clipBcard" style="left:-80px;top:600px;width:1240px;height:698px;border-radius:40px;overflow:hidden;border:14px solid #fff;box-shadow:0 0 0 12px var(--ink),0 30px 0 12px rgba(0,0,0,.4)">
+    <img id="clipB" style="width:100%;height:100%;object-fit:cover"></div>
+  
+  <div class="abs stk cap" id="s4bt1" style="top:180px;font-size:80px">Do‘stlar bilan bo‘lishish<br>uchun yaratilgan…</div>
+  <div class="abs stk cap" id="s4bt2" style="top:1450px;font-size:86px"><span style="color:var(--yel)">…lekin bo‘lishgingiz<br>kelmaydi!</span> 😄</div>
+</div>
+
+<!-- ============ S5 INGREDIENTS CLIP ============ -->
+<div class="scene" id="s5" style="background:#000">
+  <img class="full" id="clipAbg" style="width:1080px;height:1920px;object-fit:cover;filter:blur(28px) brightness(.55) saturate(1.3);transform:scale(1.15)">
+  <div class="abs" id="clipAcard" style="left:-80px;top:400px;width:1240px;height:698px;border-radius:40px;overflow:hidden;border:14px solid #fff;box-shadow:0 0 0 12px var(--ink),0 30px 0 12px rgba(0,0,0,.4)">
+    <img id="clipA" style="width:100%;height:100%;object-fit:cover"></div>
+  
+  <div class="abs stk" id="s5title" style="left:0;right:0;top:130px;font-size:90px">ICHIDA<br><span style="color:var(--yel)">NIMA BOR?</span></div>
+  <div class="abs" id="s5pills" style="left:60px;top:1200px;display:flex;flex-direction:column;gap:42px;align-items:flex-start">
+    <div class="pill" id="pl1"><div class="dot" style="background:var(--bun)"></div>Yumshoq bulochka</div>
+    <div class="pill" id="pl2"><div class="dot" style="background:#9C3A1E"></div>Sershira sosiska</div>
+    <div class="pill" id="pl3"><div class="dot" style="background:#F7A823"></div>Eritilgan pishloq</div>
+    <div class="pill" id="pl4"><div class="dot" style="background:linear-gradient(90deg,var(--red) 50%,var(--yel) 50%)"></div>Maxsus souslar</div>
+  </div>
+</div>
+
+<!-- ============ S6 OTHER HOT DOGS ============ -->
+<div class="scene redbg" id="s6">
+  <div class="rays" id="s6rays"></div><div class="halftone"></div>
+  <div class="abs stk cap" id="s6t1" style="top:200px;font-size:88px">Ishtahangiz<br><span style="color:var(--yel)">kichikroqmi?</span></div>
+  <div class="abs stk cap" id="s6t2" style="top:170px;font-size:80px">Boshqa<br>hot-doglarimiz<br><span style="color:var(--yel)">ham bor!</span></div>
+  <div class="abs" id="s6wrap" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden">
+    <img class="abs" id="s6img" src="assets/four1.png" style="left:0;top:0;width:2720px;transform-origin:0 0;filter:drop-shadow(0 24px 0 rgba(0,0,0,.35))">
+  </div>
+  <div class="abs" id="s6labels" style="left:0;right:0;top:1440px;height:200px"></div>
+</div>
+
+<!-- ============ S7 CHALLENGE ============ -->
+<div class="scene" id="s7" style="background:radial-gradient(circle at 50% 45%,#3a3335 0%,#151314 75%)">
+  <div class="rays" id="s7rays" style="background:repeating-conic-gradient(from 0deg,rgba(253,208,56,.13) 0deg 7.5deg,rgba(255,255,255,0) 7.5deg 15deg)"></div>
+  <svg class="abs" id="s7watch" style="left:290px;top:300px" width="500" height="560" viewBox="0 0 500 560">
+    <rect x="205" y="10" width="90" height="60" rx="12" fill="var(--yel)" stroke="#231F20" stroke-width="14"/>
+    <circle cx="250" cy="310" r="215" fill="#fff" stroke="#231F20" stroke-width="26"/>
+    <path id="s7arc" d="" fill="var(--red)" opacity=".9"/>
+    <g id="s7hand"><rect x="240" y="140" width="20" height="180" rx="10" fill="#231F20"/></g>
+    <circle cx="250" cy="310" r="22" fill="#231F20"/>
+  </svg>
+  <div class="abs big" id="s7t1" style="left:0;right:0;top:930px;font-size:190px">55 SM</div>
+  <div class="abs" style="left:0;right:0;top:1150px;text-align:center"><span class="plate" id="s7t2" style="display:inline-block;font-size:96px;background:var(--red)">CHALLENGE</span></div>
+  <div class="abs stk cap" id="s7t3" style="top:1430px;font-size:80px">Bir o‘zingiz<br><span style="color:var(--yel)">yeya olasizmi?</span> 🏆</div>
+</div>
+
+<!-- ============ S8 CTA ============ -->
+<div class="scene redbg" id="s8">
+  <div class="rays" id="s8rays"></div><div class="halftone"></div>
+  <img class="abs" id="s8logo" src="assets/logo.webp" style="left:240px;top:90px;width:600px;filter:drop-shadow(0 0 0 #fff) drop-shadow(0 16px 0 rgba(0,0,0,.35))">
+  <div class="abs" id="s8bike" style="left:0;top:600px;width:760px;height:470px">
+    <svg width="760" height="470" viewBox="0 0 760 470" style="position:absolute;left:0;top:0;overflow:visible">
+      <g id="speed" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".85">
+        <line x1="-170" y1="250" x2="-40" y2="250"/><line x1="-230" y1="320" x2="-60" y2="320"/><line x1="-150" y1="390" x2="-30" y2="390"/>
+      </g>
+      <!-- box -->
+      <rect x="40" y="70" width="300" height="210" rx="22" fill="var(--yel)" stroke="#231F20" stroke-width="14"/>
+      <text x="190" y="195" text-anchor="middle" font-family="Grad" font-size="46" fill="#231F20">HOTDOGGERS</text>
+      <!-- body -->
+      <path d="M90 300 L430 300 L520 210 L600 210 L640 330 L700 330 L700 380 L120 380 Z" fill="var(--red)" stroke="#231F20" stroke-width="14" stroke-linejoin="round"/>
+      <rect x="380" y="270" width="170" height="40" rx="18" fill="#231F20"/>
+      <path d="M560 210 L590 90 L650 90" fill="none" stroke="#231F20" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="655" cy="140" r="20" fill="var(--yel)" stroke="#231F20" stroke-width="10"/>
+      <g id="w1"><circle cx="190" cy="390" r="72" fill="#231F20"/><circle cx="190" cy="390" r="30" fill="#fff"/><rect x="185" y="330" width="10" height="120" fill="#231F20"/></g>
+      <g id="w2"><circle cx="610" cy="390" r="72" fill="#231F20"/><circle cx="610" cy="390" r="30" fill="#fff"/><rect x="605" y="330" width="10" height="120" fill="#231F20"/></g>
+    </svg>
+    <img src="assets/long_main.png" style="position:absolute;left:-90px;top:-20px;width:520px;transform:rotate(-6deg)">
+  </div>
+  <div class="abs" style="left:0;right:0;top:1135px;text-align:center"><span class="plate" id="s8deliv" style="display:inline-block;white-space:nowrap;font-size:64px;background:var(--ink)">🚚 <span style="color:var(--yel)">YETKAZIB BERISH BOR!</span></span></div>
+  <div class="abs" id="s8phone" style="left:60px;right:60px;top:1310px;height:180px;background:#fff;border:12px solid var(--ink);border-radius:34px;display:flex;align-items:center;justify-content:center;gap:28px;box-shadow:0 16px 0 rgba(0,0,0,.35)">
+    <svg width="110" height="110" viewBox="0 0 110 110"><circle cx="55" cy="55" r="52" fill="var(--red)"/><path d="M38 28 L48 26 L54 42 L46 48 C50 58 56 64 66 68 L72 60 L88 66 L86 76 C84 84 76 88 68 86 C46 80 30 64 24 42 C22 34 28 28 38 28 Z" fill="#fff"/></svg>
+    <div style="font-family:Alfa;font-size:92px;white-space:nowrap;color:var(--ink)">(71) 200-02-51</div>
+  </div>
+  <div class="abs" id="s8tg" style="left:100px;right:100px;top:1540px;height:150px;background:#fff;border:12px solid var(--ink);border-radius:34px;display:flex;align-items:center;justify-content:center;gap:24px;box-shadow:0 16px 0 rgba(0,0,0,.35)">
+    <svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="46" fill="#2AABEE"/><path d="M22 47 L70 28 C73 27 75 29 74 32 L66 70 C65 73 62 74 59 72 L47 63 L41 69 C40 70 38 70 38 68 L39 56 L63 35 L33 53 L22 50 C19 49 19 48 22 47 Z" fill="#fff"/></svg>
+    <div style="font-family:Rubik;font-weight:800;font-size:72px;color:var(--ink)">@hotdoggersuz_uz</div>
+  </div>
+  <div class="abs stk" id="s8tag" style="left:0;right:0;top:1750px;font-size:50px;white-space:nowrap">Uzunligi — 55 sm. <span style="color:var(--yel)">Mazasi — cheksiz!</span></div>
+</div>
+
+<!-- global flash for transitions -->
+<div class="full" id="flash" style="background:#fff;opacity:0;pointer-events:none"></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const prog=(t,s,d)=>clamp((t-s)/d);
+const eOut=x=>1-Math.pow(1-x,3);
+const eIn=x=>x*x*x;
+const eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const eBack=x=>{const c1=2.2,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const eEl=x=>x===0?0:x===1?1:Math.pow(2,-10*x)*Math.sin((x*10-.75)*(2*Math.PI/3))+1;
+const lerp=(a,b,x)=>a+(b-a)*x;
+// pop-in: scale with back-ease, fade
+function pop(el,t,s,d=.45,from=0){const p=prog(t,s,d);const sc=lerp(from,1,eBack(p));el.style.opacity=p>0?1:0;return sc;}
+function show(el,t,s,e,fade=.12){const a=prog(t,s,fade)*(1-prog(t,e-fade,fade));el.style.opacity=a;return a;}
+function shake(t,s,d,amp){const p=prog(t,s,d);if(p<=0||p>=1)return [0,0];const k=(1-p)*amp;return [Math.sin(t*93)*k,Math.cos(t*71)*k];}
+
+// Scene timing (global seconds)
+const SC={s1:[0,3.35],s2:[3.35,7.85],s3:[7.85,10.55],s4a:[10.55,12.75],s4b:[12.75,16.55],s5:[16.55,21.7],s6:[21.7,26.05],s7:[26.05,28.55],s8:[28.55,40]};
+
+// tape ticks
+(function(){const w=$('s2ticks');let h='';for(let i=0;i<=60;i++){const x=i*2081/55;const big=i%5===0;
+  h+=`<div style="position:absolute;left:${x}px;top:0;width:${big?8:5}px;height:${big?70:40}px;background:#231F20"></div>`;
+  if(big)h+=`<div style="position:absolute;left:${x-40}px;top:72px;width:80px;text-align:center;font:44px Grad;color:#231F20">${i}</div>`;}
+  w.innerHTML=h;})();
+// phones
+(function(){let h='';for(let i=0;i<3;i++)h+=`<div id="ph${i}" style="position:absolute;left:0;top:${i*402}px;width:186px;height:382px;border-radius:34px;background:#231F20;border:8px solid #fff;box-shadow:0 12px 0 rgba(0,0,0,.35)">
+ <div style="position:absolute;left:12px;right:12px;top:30px;bottom:30px;border-radius:18px;background:linear-gradient(160deg,#5ab0ff,#2a5fd0)"></div>
+ <div style="position:absolute;left:70px;top:10px;width:46px;height:10px;border-radius:5px;background:#444"></div>
+ <div style="position:absolute;left:0;right:0;top:150px;text-align:center;font:72px Alfa;color:#fff;-webkit-text-stroke:8px #231F20;paint-order:stroke fill">x${i+1}</div></div>`;$('s4phones').innerHTML=h;})();
+// s6 labels
+const DOGS=[{x:472,n:'KLASSIK'},{x:1088,n:'PISHLOQLI'},{x:1700,n:'ACHCHIQ 🌶'},{x:2328,n:'TOVUQLI'}];
+$('s6labels').innerHTML=DOGS.map((d,i)=>`<div id="lb${i}" class="plate" style="position:absolute;left:50%;top:0;transform:translateX(-50%);font-size:86px;white-space:nowrap;background:var(--yel);color:#231F20">${d.n}</div>`).join('');
+// splats
+(function(){let h='';const rnd=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(7);
+  for(let i=0;i<26;i++){const a=rnd()*Math.PI*2,dist=300+rnd()*420,r=18+rnd()*46,c=rnd()<.5?'#C4343A':'#FDD038';
+    h+=`<circle class="sp" data-a="${a}" data-d="${dist}" cx="540" cy="640" r="${r}" fill="${c}" stroke="#231F20" stroke-width="8"/>`;}
+  $('s3splat').innerHTML=h;})();
+
+let CLIPA_N=0,CLIPB_N=0;
+window.setClipCounts=(a,b)=>{CLIPA_N=a;CLIPB_N=b;};
+function clipFrame(dir,n,t0,t,rate=1){if(!n)return '';const f=clamp(Math.floor((t-t0)*30*rate),0,n-1)+1;return `assets/${dir}/f${String(f).padStart(4,'0')}.jpg`;}
+
+window.render=async function(t){
+  for(const [id,[s,e]] of Object.entries(SC)){ $(id).style.opacity=(t>=s&&t<e)?1:0; $(id).style.display=(t>=s-0.01&&t<e)?'block':'none'; }
+  // flash on cuts
+  let fl=0;for(const c of [3.35,7.85,10.55,12.75,16.55,21.7,26.05,28.55]){const d=t-c;if(d>=0&&d<.18)fl=Math.max(fl,.55*(1-d/.18));}
+  $('flash').style.opacity=fl;
+  const rot=t*6;
+  for(const r of ['s2rays','s3rays','s4rays','s6rays','s7rays','s8rays'])$(r).style.transform=`rotate(${rot}deg)`;
+
+  // ---- S1
+  if(t<3.4){
+    $('s1flash').style.opacity=(Math.sin(t*14)>0.3&&t>0.4)?0.35:0;
+    $('s1stripT').style.transform=`translateX(${-((t*120)%170)}px) rotate(-3deg)`;
+    $('s1stripB').style.transform=`translateX(${-170+((t*120)%170)}px) rotate(3deg)`;
+    const sg=pop($('s1sign'),t,.1,.5);const [sx,sy]=shake(t,.6,1.2,14);
+    $('s1sign').style.transform=`translate(${sx}px,${sy}px) scale(${sg}) rotate(${Math.sin(t*20)*4*(t<1.8?1:0)}deg)`;
+    const s1=pop($('s1t1'),t,.55,.4,2.4);$('s1t1').style.transform=`scale(${s1}) translate(${sx}px,${sy}px)`;
+    const s2=pop($('s1t2'),t,1.35,.45);$('s1t2').style.transform=`translateY(${(1-s2)*80}px) scale(${.6+.4*s2})`;
+    const out=prog(t,3.15,.2);$('s1').style.transform=`scale(${1+out*.3})`;
+  }
+  // ---- S2
+  if(t>=3.3&&t<7.9){
+    const p=prog(t,3.35,4.45);const dogW=2081;const x=lerp(1080,1080-dogW-10,eIO(p));
+    $('s2dog').style.left=x+'px';$('s2dog').style.transform=`translateY(${Math.sin(t*5)*8}px)`;
+    $('s2ticks').style.left=(x+40)+'px';$('s2ticks').style.left=(x+40-40)+'px';
+    const cm=Math.round(55*clamp((1080-x)/dogW));
+    $('s2count').textContent=cm+' sm';
+    $('s2count').style.color=cm>=55?'#FDD038':'#fff';
+    const c1=show($('s2t1'),t,3.45,5.75);$('s2t1').style.transform=`scale(${.8+.2*eBack(prog(t,3.45,.4))})`;
+    const c2=show($('s2t2'),t,5.75,7.85);$('s2t2').style.transform=`scale(${.8+.2*eBack(prog(t,5.75,.4))})`;
+    $('s2tape').style.transform=`translateY(${(1-eOut(prog(t,3.35,.5)))*260}px)`;
+  }
+  // ---- S3
+  if(t>=7.8&&t<10.6){
+    const sc=pop($('s3num'),t,7.85,.35,3.2);const [sx,sy]=shake(t,7.9,.6,26);
+    $('s3num').style.transform=`translate(${sx}px,${sy}px) scale(${sc}) rotate(-4deg)`;
+    const sp=eOut(prog(t,7.92,.5));
+    document.querySelectorAll('.sp').forEach(c=>{const a=+c.dataset.a,d=+c.dataset.d;c.setAttribute('cx',540+Math.cos(a)*d*sp);c.setAttribute('cy',640+Math.sin(a)*d*sp*1.3);c.style.opacity=sp>0?1-prog(t,9.6,.6)*.6:0;});
+    const dp=eBack(prog(t,8.1,.5));$('s3dog').style.transform=`translateX(${(1-dp)*-1200}px) rotate(${-6+Math.sin(t*3)*1.5}deg) translate(${sx}px,${sy}px)`;
+    const p1=pop($('s3p1'),t,8.4,.4);$('s3p1').style.transform=`scale(${p1}) rotate(-2deg)`;
+    const p2=pop($('s3p2'),t,9.0,.4);$('s3p2').style.transform=`scale(${p2})`;
+  }
+  // ---- S4a
+  if(t>=10.5&&t<12.8){
+    // vertical dog: rotate 90deg: dog length 1400 -> visual height 1400
+    const ip=eBack(prog(t,10.55,.5));
+    $('s4dog').style.transform=`translate(${700-(1-ip)*900}px,140px) rotate(90deg)`;
+    for(let i=0;i<3;i++){const s=pop($('ph'+i),t,10.85+i*.28,.35);$('ph'+i).style.transform=`scale(${s}) rotate(${(i%2?4:-4)}deg)`;}
+    const c=pop($('s4cap'),t,10.7,.4);$('s4cap').style.transform=`scale(${c})`;
+  }
+  // ---- S4b
+  if(t>=12.7&&t<16.6){
+    const src=clipFrame('clipB',CLIPB_N,12.75,t,1.25);if(src&&$('clipB').getAttribute('src')!==src){$('clipB').src=src;$('clipBbg').src=src;await $('clipB').decode().catch(()=>{});await $('clipBbg').decode().catch(()=>{});}
+    $('clipB').style.transform=`scale(${1.02+prog(t,12.75,3.8)*.08})`;
+    const cb=eBack(prog(t,12.75,.5));$('clipBcard').style.transform=`translateX(${(1-cb)*1300}px) rotate(${-3+Math.sin(t*1.5)}deg)`;
+    const a=pop($('s4bt1'),t,12.85,.45);$('s4bt1').style.transform=`scale(${a})`;
+    const b=pop($('s4bt2'),t,15.05,.45);$('s4bt2').style.transform=`scale(${b}) rotate(-2deg)`;
+  }
+  // ---- S5
+  if(t>=16.5&&t<21.75){
+    const src=clipFrame('clipA',CLIPA_N,16.55,t,0.97);if(src&&$('clipA').getAttribute('src')!==src){$('clipA').src=src;$('clipAbg').src=src;await $('clipA').decode().catch(()=>{});await $('clipAbg').decode().catch(()=>{});}
+    $('clipA').style.transform=`scale(${1.02+prog(t,16.55,5.2)*.1})`;
+    const ca=eBack(prog(t,16.55,.5));$('clipAcard').style.transform=`translateX(${(1-ca)*-1300}px) rotate(${3+Math.sin(t*1.5)}deg)`;
+    const tt=pop($('s5title'),t,16.6,.4);$('s5title').style.transform=`scale(${tt})`;
+    [16.58,17.84,19.06,20.32].forEach((s,i)=>{const el=$('pl'+(i+1));const p=eBack(prog(t,s,.4));el.style.opacity=prog(t,s,.05);el.style.transform=`translateX(${(1-p)*-700}px) rotate(${i%2?2:-2}deg)`;});
+  }
+  // ---- S6
+  if(t>=21.65&&t<26.1){
+    show($('s6t1'),t,21.7,23.4);$('s6t1').style.transform=`scale(${.8+.2*eBack(prog(t,21.75,.4))})`;
+    show($('s6t2'),t,23.4,26.1);$('s6t2').style.transform=`scale(${.8+.2*eBack(prog(t,23.4,.4))})`;
+    const stops=[21.9,22.85,23.8,24.75];
+    // camera position (dog index float)
+    let idx=0;for(let i=1;i<4;i++)idx+=eIO(prog(t,stops[i]-.3,.3));
+    const zoomOut=eIO(prog(t,25.45,.45));
+    const S=lerp(1.3,0.385,zoomOut);
+    const cx=lerp(lerp(DOGS[Math.floor(idx)].x,DOGS[Math.min(3,Math.ceil(idx))].x,idx-Math.floor(idx)),1360,zoomOut);
+    const cy=900;const yScreen=lerp(1000,1000,zoomOut);
+    const intro=eBack(prog(t,21.7,.5));
+    $('s6img').style.transform=`translate(${540-cx*S+(1-intro)*1100}px,${yScreen-cy*S}px) scale(${S})`;
+    DOGS.forEach((d,i)=>{const el=$('lb'+i);const on=prog(t,stops[i]-.05,.25)*(1-prog(t,(i<3?stops[i+1]-.3:25.4),.2));
+      el.style.opacity=on;el.style.transform=`translateX(-50%) scale(${.6+.4*eBack(clamp(on))}) rotate(-3deg)`;});
+  }
+  // ---- S7
+  if(t>=26.0&&t<28.6){
+    const w=pop($('s7watch'),t,26.05,.45);$('s7watch').style.transform=`scale(${w}) rotate(${Math.sin(t*30)*2}deg)`;
+    const ang=prog(t,26.2,2.3)*360;$('s7hand').setAttribute('transform',`rotate(${ang} 250 310)`);
+    const r=200,a=(ang-90)*Math.PI/180;const large=ang>180?1:0;
+    $('s7arc').setAttribute('d',ang>0?`M250 310 L250 110 A${r} ${r} 0 ${large} 1 ${250+r*Math.cos(a)} ${310+r*Math.sin(a)} Z`:'');
+    const t1=pop($('s7t1'),t,26.15,.35,2.5);$('s7t1').style.transform=`scale(${t1})`;
+    const t2=pop($('s7t2'),t,26.4,.35);$('s7t2').style.transform=`scale(${t2}) rotate(-4deg)`;
+    const t3=pop($('s7t3'),t,26.8,.4);$('s7t3').style.transform=`scale(${t3})`;
+  }
+  // ---- S8
+  if(t>=28.5){
+    const lg=pop($('s8logo'),t,28.6,.5);$('s8logo').style.transform=`scale(${lg}) rotate(${Math.sin(t*2.4)*2}deg)`;
+    const bx=lerp(-900,160,eOut(prog(t,28.7,.7)));const bob=Math.sin(t*16)*5;
+    $('s8bike').style.transform=`translate(${bx}px,${bob}px) rotate(${-2+Math.sin(t*8)}deg)`;
+    $('w1').setAttribute('transform',`rotate(${t*720} 190 390)`);$('w2').setAttribute('transform',`rotate(${t*720} 610 390)`);
+    $('speed').setAttribute('opacity',.5+.4*Math.sin(t*20));
+    const d=pop($('s8deliv'),t,29.1,.4);$('s8deliv').style.transform=`scale(${d}) rotate(-2deg)`;
+    const ph=pop($('s8phone'),t,30.2,.45);const pulse=t>31?1+.035*Math.sin((t-31)*6):1;$('s8phone').style.transform=`scale(${ph*pulse})`;
+    const tg=pop($('s8tg'),t,33.75,.45);$('s8tg').style.transform=`scale(${tg})`;
+    const tag=pop($('s8tag'),t,35.4,.45);$('s8tag').style.transform=`scale(${tag})`;
+  }
+};
+</script>
+</body></html>
