@@ -321,9 +321,10 @@ def crescent(x, y, r, color=ORANGE, rot=-20):
 def fx_zzz(canvas, u, x, y):
     for k in range(3):
         p = (u * 1 + k / 3) % 1.0
-        a = math.sin(math.pi * p)
-        L = Lettering("z", size=int(26 + 14 * k * 0.5 + 10 * p))
-        L.draw(canvas, x + 28 * p + k * 4, y - 70 * p, fn=lambda it: dict(a=a, r=-15 + 10 * math.sin(TAU * p)))
+        a = min(1.0, math.sin(math.pi * p) * 1.6)
+        L = Lettering("z", size=int(22 + 26 * p))
+        L.draw(canvas, x + 70 * p + 8 * math.sin(TAU * p), y - 95 * p,
+               fn=lambda it: dict(a=a, r=-12 + 12 * math.sin(TAU * p)))
 
 
 def fx_clock(fx, u, x, y, r):
@@ -576,7 +577,7 @@ def specs():
         def f(it):
             if it["ch"] == ".":
                 d = it["idx"] - first_dot[0]
-                return dict(a=1.0 if d < k else 0.18, dy=-7 * (1.0 if d == k - 1 else 0.0))
+                return dict(a=1.0 if d < k else 0.0, dy=-7 * (1.0 if d == k - 1 else 0.0))
             return dict(dy=-3 * math.sin(TAU * u + it["idx"] * 0.3))
         return f
     Lk = L("Kutib turing...", 70, 440)
@@ -635,13 +636,13 @@ def specs():
               lambda u, cv: crescent(80, 200, 30, ORANGE, -20),
               layer(lambda fx, u: [fx.star5(x, y, r * (0.5 + 0.5 * math.sin(TAU * (u * 2 + k * 0.27))), WHITE + (255,), rot=12 * k)
                                    for k, (x, y, r) in enumerate([(140, 170, 9), (430, 330, 8), (60, 330, 7), (460, 420, 9)])])],
-        front=[lambda u, cv: fx_zzz(cv, u, 380, 220)],
+        front=[lambda u, cv: fx_zzz(cv, u, 360, 235)],
         text=dict(L=L("Xayrli tun!", 84), x=256, y=72, anim=lambda u: T_float(u, 4)))
 
     # 23 Tez va xavfsiz — flying like an airplane, clouds racing by
     sp = pose("p18_fly", 300)
     S["23_tez_va_xavfsiz"] = dict(
-        char=dict(sprite=sp, x=256, y=470, motion=M_fly),
+        char=dict(sprite=sp, x=256, y=492, motion=M_fly),
         back=[layer(lambda fx, u: (fx_clouds(fx, u, [(220, 40, 0.0), (330, 30, 0.45), (430, 46, 0.75)], 1, WHITE, 200),
                                    fx_speedlines(fx, u, [200, 260, 380, 450], SKY, (60, 120), 2, 8, 230, 6)))],
         front=[layer(lambda fx, u: fx.plane(SIZE + 60 - ((u * 1 + 0.5) % 1.0) * (SIZE + 140), 470, 22, BLUE_L + (255,), -4))],

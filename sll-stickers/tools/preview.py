@@ -27,7 +27,7 @@ def decode(path, outdir):
 
 
 def sheet(ids):
-    files = sorted(glob.glob(os.path.join(ST, "*.webm")))
+    files = sorted(f for f in glob.glob(os.path.join(ST, "*.webm")) if not f.endswith(".tmp.webm") and not os.path.basename(f).startswith("_"))
     if ids:
         files = [f for f in files if any(os.path.basename(f).startswith(i) for i in ids)]
     T = 192
@@ -56,7 +56,7 @@ def sheet(ids):
 
 
 def grid():
-    files = sorted(glob.glob(os.path.join(ST, "*.webm")))
+    files = sorted(f for f in glob.glob(os.path.join(ST, "*.webm")) if not f.endswith(".tmp.webm") and not os.path.basename(f).startswith("_"))
     cols = 5
     T = 256
     rows = (len(files) + cols - 1) // cols

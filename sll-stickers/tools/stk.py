@@ -465,7 +465,7 @@ def encode_webm(frame_dir, out_path, max_kb=248):
     kbps = int(max_kb * 8 * 1.024 / dur * 0.5)   # alpha plane roughly doubles the payload
     log = os.path.join(frame_dir, "pass")
     src = ["-framerate", str(FPS), "-i", os.path.join(frame_dir, "%03d.png")]  # dir holds exactly NFRAMES frames
-    tmp = out_path + ".tmp.webm"
+    tmp = os.path.join(frame_dir, "encode.webm")
     best = None  # (kb, kbps)
     for _ in range(5):
         common = ["-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-b:v", "%dk" % kbps,
