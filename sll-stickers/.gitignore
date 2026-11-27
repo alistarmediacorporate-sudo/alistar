@@ -1,0 +1,4 @@
+.qa/
+*.tmp.webm
+__pycache__/
+SLL_stickers_pack.zip
