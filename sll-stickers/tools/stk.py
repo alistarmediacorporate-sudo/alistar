@@ -240,9 +240,12 @@ def _glyph(ch, size, stroke, depth):
 class Lettering:
     """A line (or lines) of text built from separately animatable glyphs."""
 
-    def __init__(self, lines, size=64, stroke=None, depth=None, max_w=480, gap=0.98):
+    def __init__(self, lines, size=64, stroke=None, depth=None, max_w=480, gap=0.84):
         if isinstance(lines, str):
             lines = [lines]
+        # Uzbek oʻ/gʻ (U+02BB) and tutuq (U+02BC) have very wide advances in
+        # Nunito; the visually identical U+2018/U+2019 sit tight to the letter.
+        lines = [l.replace("\u02bb", "\u2018").replace("\u02bc", "\u2019") for l in lines]
         self.items = []  # (glyph_img, cx, cy, line_idx, char_idx_global)
         size0 = size
         # shrink to fit width
@@ -261,7 +264,7 @@ class Lettering:
         lh = (asc + desc) * gap
         total_h = lh * len(lines)
         gi = 0
-        marks = "ʻʼ’'"
+        marks = "\u02bb\u02bc\u2018\u2019'"
         for li, line in enumerate(lines):
             lw = f.getlength(line)
             x0 = -lw / 2

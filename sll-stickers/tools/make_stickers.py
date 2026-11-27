@@ -449,7 +449,7 @@ def specs():
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: dict(bend=4 * math.sin(TAU * u))),
         back=[glow_layer(256, 330, 230, BLUE_L, 90)],
         front=[layer(lambda fx, u: (fx_motion_arcs(fx, u, 150, 250, -1), fx_sparkles(fx, u, [(70, 300), (440, 260), (420, 380)], WHITE, 12)))],
-        text=dict(L=L(["Assalomu", "alaykum!"], 64), x=256, y=92, anim=lambda u: T_wave(u, 7, 2)))
+        text=dict(L=L(["Assalomu", "alaykum!"], 64), x=256, y=0, anim=lambda u: T_wave(u, 7, 2)))
 
     # 02 Va alaykum assalom — hand comes down from the wave onto the heart
     sp = video(57, 100, 330)
@@ -457,7 +457,7 @@ def specs():
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: dict(bend=3 * math.sin(TAU * u))),
         back=[ray_layer(256, 330, 12, 60, 280, WHITE, 45)],
         front=[layer(lambda fx, u: fx_sparkles(fx, u, [(90, 260), (430, 230), (110, 420), (420, 410)], WHITE, 12))],
-        text=dict(L=L(["Va alaykum", "assalom!"], 64), x=256, y=92, anim=lambda u: T_hopseq(u, 0.1, 0.03, 14)))
+        text=dict(L=L(["Va alaykum", "assalom!"], 64), x=256, y=0, anim=lambda u: T_hopseq(u, 0.1, 0.03, 14)))
 
     # 03 Rahmat — arms open + floating hearts
     sp = video(117, 146, 340)
@@ -481,7 +481,7 @@ def specs():
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: dict(bend=3 * math.sin(TAU * u))),
         back=[layer(lambda fx, u: fx_confetti(fx, u, 22, seed=2, area=(10, 150, 502, 512)))],
         front=[layer(lambda fx, u: fx_confetti(fx, u, 10, seed=9, area=(10, 150, 502, 512)))],
-        text=dict(L=L(["Xush", "kelibsiz!"], 72), x=256, y=88, anim=lambda u: T_hopseq(u, 0.05, 0.035, 18)))
+        text=dict(L=L(["Xush", "kelibsiz!"], 72), x=256, y=0, anim=lambda u: T_hopseq(u, 0.05, 0.035, 18)))
 
     # 06 Omin — dua, slowly turning light rays
     sp = pose("p01_omin", 385)
@@ -540,14 +540,14 @@ def specs():
         text=dict(L=L("Xoʻp boʻladi!", 78), x=256, y=70, anim=lambda u: T_hopseq(u, 0.06, 0.03, 16)))
 
     # 13 Yukingiz yo'lda — running with the parcel
-    sp = pose("p08_running", 330)
+    sp = pose("p08_running", 305)
     S["13_yukingiz_yolda"] = dict(
-        char=dict(sprite=sp, x=250, y=486, motion=M_run),
+        char=dict(sprite=sp, x=262, y=494, motion=M_run),
         back=[layer(lambda fx, u: (fx_clouds(fx, u, [(250, 36, 0.1), (380, 28, 0.55), (200, 22, 0.8)], 1, SKY, 170),
                                    fx_speedlines(fx, u, [240, 300, 360, 420], WHITE, (60, 120), 3, 4, 220, 7),
                                    fx.plane(SIZE + 60 - ((u * 1) % 1.0) * (SIZE + 140), 200, 26, BLUE_L + (255,), -8)))],
         front=[layer(lambda fx, u: fx_puffs(fx, u, [(170, 488), (205, 492)], 4))],
-        text=dict(L=L(["Yukingiz", "yoʻlda!"], 72), x=256, y=86, anim=lambda u: T_wave(u, 6, 2)))
+        text=dict(L=L(["Yukingiz", "yoʻlda!"], 66), x=256, y=0, anim=lambda u: T_wave(u, 5, 2)))
 
     # 14 Yetkazildi — parcel delivered + check badge
     sp = pose("p09_box", 350)
@@ -565,7 +565,7 @@ def specs():
         back=[glow_layer(256, 340, 230, BLUE_L, 80)],
         front=[layer(lambda fx, u: (fx_check(fx, 96, 330, 26, prog=min(1, (u % 1.0) / 0.2), scale=1 + 0.2 * pulse(u, 0.22, 0.05)),
                                     fx_check(fx, 430, 300, 22, prog=min(1, ((u - 0.45) % 1.0) / 0.2), scale=1 + 0.2 * pulse(u, 0.67, 0.05))))],
-        text=dict(L=L(["Buyurtma", "qabul qilindi!"], 64), x=256, y=88, anim=lambda u: T_wave(u, 5, 1, 0.3)))
+        text=dict(L=L(["Buyurtma", "qabul qilindi!"], 64), x=256, y=0, anim=lambda u: T_wave(u, 5, 1, 0.3)))
 
     # 16 Kutib turing... — watch, ticking clock, typing dots
     sp = pose("p11_watch", 380)
@@ -579,7 +579,7 @@ def specs():
                 return dict(a=1.0 if d < k else 0.18, dy=-7 * (1.0 if d == k - 1 else 0.0))
             return dict(dy=-3 * math.sin(TAU * u + it["idx"] * 0.3))
         return f
-    Lk = L("Kutib turing...", 74)
+    Lk = L("Kutib turing...", 70, 440)
     first_dot = [min(it["idx"] for it in Lk.items if it["ch"] == ".")]
     S["16_kutib_turing"] = dict(
         char=dict(sprite=sp, x=230, y=506, motion=lambda u: M_sway(u, 6, 1.5, 1)),
@@ -587,14 +587,14 @@ def specs():
         text=dict(L=Lk, x=256, y=72, anim=kutib_anim))
 
     # 17 Juma muborak — tulips, crescent & twinkling stars
-    sp = pose("p12_tulips", 360)
+    sp = pose("p12_tulips", 335)
     S["17_juma_muborak"] = dict(
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_sway(u, 8, 1.2)),
         back=[glow_layer(256, 330, 240, SKY, 110),
               lambda u, cv: crescent(420, 215, 34, ORANGE, -30 + 4 * math.sin(TAU * u)),
               layer(lambda fx, u: [fx.star5(x, y, r * (0.6 + 0.4 * math.sin(TAU * (u * 2 + k * 0.3))), ORANGE + (255,), rot=10 * k)
                                    for k, (x, y, r) in enumerate([(80, 230, 12), (120, 300, 8), (460, 300, 9), (60, 400, 10), (440, 400, 8)])])],
-        text=dict(L=L(["Juma", "muborak!"], 74), x=256, y=88, anim=lambda u: T_wave(u, 5, 1, 0.4)))
+        text=dict(L=L(["Juma", "muborak!"], 74), x=256, y=0, anim=lambda u: T_wave(u, 5, 1, 0.4)))
 
     # 18 Bayramingiz muborak — gift + confetti
     sp = pose("p13_gift", 330)
@@ -602,7 +602,7 @@ def specs():
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_bounce(u, 2, 16, 0.08)),
         back=[layer(lambda fx, u: fx_confetti(fx, u, 26, seed=31))],
         front=[layer(lambda fx, u: fx_confetti(fx, u, 8, seed=33, area=(0, 160, SIZE, SIZE)))],
-        text=dict(L=L(["Bayramingiz", "muborak!"], 70), x=256, y=88, anim=lambda u: T_hopseq(u, 0.05, 0.025, 16)))
+        text=dict(L=L(["Bayramingiz", "muborak!"], 70), x=256, y=0, anim=lambda u: T_hopseq(u, 0.05, 0.025, 16)))
 
     # 19 Ishlaringizga omad — cheering jump, star burst
     sp = pose("p14_cheer", 340)
@@ -610,7 +610,7 @@ def specs():
         char=dict(sprite=sp, x=256, y=506, motion=lambda u: M_bounce(u, 2, 30, 0.12)),
         back=[ray_layer(256, 330, 16, 60, 300, ORANGE, 55, 8, 2),
               layer(lambda fx, u: fx_burst(fx, u, 256, 300, 12, 110, 250, 2, ORANGE, seed=19))],
-        text=dict(L=L(["Ishlaringizga", "omad!"], 68), x=256, y=86, anim=lambda u: T_wave(u, 6, 2)))
+        text=dict(L=L(["Ishlaringizga", "omad!"], 68), x=256, y=0, anim=lambda u: T_wave(u, 6, 2)))
 
     # 20 Uzr — shy, sweat drop
     sp = pose("p15_shy", 385)
@@ -645,7 +645,7 @@ def specs():
         back=[layer(lambda fx, u: (fx_clouds(fx, u, [(220, 40, 0.0), (330, 30, 0.45), (430, 46, 0.75)], 1, WHITE, 200),
                                    fx_speedlines(fx, u, [200, 260, 380, 450], SKY, (60, 120), 2, 8, 230, 6)))],
         front=[layer(lambda fx, u: fx.plane(SIZE + 60 - ((u * 1 + 0.5) % 1.0) * (SIZE + 140), 470, 22, BLUE_L + (255,), -4))],
-        text=dict(L=L(["Tez va", "xavfsiz!"], 74), x=256, y=88, anim=lambda u: T_wave(u, 6, 2)))
+        text=dict(L=L(["Tez va", "xavfsiz!"], 74), x=256, y=0, anim=lambda u: T_wave(u, 6, 2)))
 
     # 24 Ma'qul — satisfied nod + check stamp
     if os.path.exists(os.path.join(POSES, "p19_maqul.webp")):
