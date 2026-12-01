@@ -14,7 +14,7 @@ import {
 } from 'remotion';
 
 export const FPS = 30;
-export const DURATION = 33 * FPS;
+export const DURATION = Math.round(31.5 * FPS);
 
 // Voiceover starts at OFF seconds; all timings below are absolute seconds.
 const OFF = 0.4;
@@ -275,6 +275,25 @@ const WatchCut: React.FC<{height: number; x?: number; y?: number; sweepAt?: numb
 	);
 };
 
+// AI-generated background plate (ElevenLabs / Seedance), cover-fit, muted.
+const BgVideo: React.FC<{src: string; startSec?: number; rate?: number; dim?: number}> = ({
+	src,
+	startSec = 0,
+	rate = 1,
+	dim = 0.15,
+}) => (
+	<AbsoluteFill style={{background: '#000'}}>
+		<OffthreadVideo
+			src={staticFile(src)}
+			startFrom={f(startSec)}
+			playbackRate={rate}
+			muted
+			style={{width: '100%', height: '100%', objectFit: 'cover'}}
+		/>
+		<AbsoluteFill style={{background: '#000', opacity: dim}} />
+	</AbsoluteFill>
+);
+
 // ---------- scenes ----------
 
 // A. Hook 0 – 5.3
@@ -301,7 +320,7 @@ const Model: React.FC = () => {
 	const L = (t: number) => vo(t) - 5.3;
 	return (
 		<AbsoluteFill>
-			<GreenBg />
+			<BgVideo src="bg-smoke.mp4" />
 			<WatchCut height={900} y={820} sweepAt={0.4} />
 			<BigWord text="CASIO B650" at={L(4.96)} y={1330} size={132} />
 			<div style={{position: 'absolute', top: 1510, left: 0, right: 0, textAlign: 'center'}}>
@@ -388,8 +407,8 @@ const Features: React.FC = () => {
 			{seg(
 				4,
 				<>
-					<Photo src="hand.jpg" origin="48% 58%" from={2.6} to={3.2} durSec={d(4)} />
-					<Vignette />
+					<BgVideo src="bg-water.mp4" startSec={0.5} dim={0.1} />
+					<WatchCut height={820} y={760} sweepAt={0.2} />
 					<Label text="5 BAR" at={0.1} />
 					<div
 						style={{
@@ -409,7 +428,7 @@ const Features: React.FC = () => {
 			{seg(
 				5,
 				<>
-					<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #1b1b1b, #000 70%)'}} />
+					<BgVideo src="bg-smoke.mp4" startSec={2} dim={0.45} />
 					<WatchCut height={900} y={800} sweepAt={0.2} />
 					<BigWord text="BITTA QORA" at={0.25} y={1320} size={120} />
 					<BigWord text="USLUB" at={0.55} y={1460} size={120} color={AMBER} />
@@ -499,13 +518,7 @@ const Price: React.FC = () => {
 	const scale = 1 + 0.12 * Math.sin(Math.min(1, punch) * Math.PI);
 	return (
 		<AbsoluteFill>
-			<AbsoluteFill style={{overflow: 'hidden'}}>
-				<Img
-					src={staticFile('flatlay.jpg')}
-					style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(28px)', transform: 'scale(1.15)'}}
-				/>
-			</AbsoluteFill>
-			<AbsoluteFill style={{background: GREEN_DEEP, opacity: 0.78}} />
+			<BgVideo src="bg-smoke.mp4" startSec={3.5} dim={0.2} />
 			<WatchCut height={720} x={540} y={640} sweepAt={0.1} />
 			<div
 				style={{
@@ -545,7 +558,7 @@ const Delivery: React.FC = () => {
 	const L = (t: number) => vo(t) - S;
 	return (
 		<AbsoluteFill>
-			<GreenBg />
+			<BgVideo src="bg-streaks.mp4" dim={0.35} />
 			<div style={{position: 'absolute', top: 230, left: 0, right: 0, textAlign: 'center'}}>
 				<Pill text="CASIO B650 · 55$" at={0.05} outline size={38} />
 			</div>
@@ -567,9 +580,6 @@ const Delivery: React.FC = () => {
 				{CITIES.map((c, i) => (
 					<City key={c} name={c} at={0.6 + i * 0.22} />
 				))}
-			</div>
-			<div style={{position: 'absolute', top: 1400, left: 0, right: 0, textAlign: 'center'}}>
-				<Pill text="✓ QABUL QILGANDA TO'LOV" at={L(27.4)} size={50} />
 			</div>
 		</AbsoluteFill>
 	);
@@ -603,12 +613,12 @@ const City: React.FC<{name: string; at: number}> = ({name, at}) => {
 	);
 };
 
-// H. CTA 29.6 – 33.0
+// H. CTA 28.15 – 31.5
 const CTA: React.FC = () => {
 	const frame = useCurrentFrame();
-	const S = 29.6;
+	const S = 28.15;
 	const clickAt = 1.25;
-	const btn = usePop(vo(29.41) - S);
+	const btn = usePop(vo(27.94) - S);
 	const press = interpolate(frame, [f(clickAt), f(clickAt) + 3, f(clickAt) + 7], [1, 0.92, 1], {
 		extrapolateLeft: 'clamp',
 		extrapolateRight: 'clamp',
@@ -703,9 +713,16 @@ const Sfx: React.FC<{at: number; src: string; vol?: number}> = ({at, src, vol = 
 
 const SoundDesign: React.FC = () => (
 	<>
-		<Audio src={staticFile('music.wav')} volume={0.35} />
+		<Audio
+			src={staticFile('music-el.mp3')}
+			volume={(fr) =>
+				interpolate(fr, [0, f(0.35), f(29.7), f(30.1), f(31.0), f(31.5)], [0.75, 0.3, 0.3, 0.75, 0.75, 0], {
+					extrapolateRight: 'clamp',
+				})
+			}
+		/>
 		<Sequence from={f(OFF)}>
-			<Audio src={staticFile('vo.mp3')} volume={1} />
+			<Audio src={staticFile('vo.wav')} volume={1} />
 		</Sequence>
 		<Sfx at={0.2} src="beep" vol={0.9} />
 		<Sfx at={vo(3.1)} src="whoosh" vol={0.5} />
@@ -714,24 +731,23 @@ const SoundDesign: React.FC = () => (
 		<Sfx at={vo(7.04)} src="pop" vol={0.7} />
 		<Sfx at={vo(8.0)} src="pop" vol={0.7} />
 		{[9.3, vo(10.48), vo(11.68), vo(12.6), vo(13.44), vo(15.09)].map((t) => (
-			<Sfx key={t} at={t} src="tick" vol={0.8} />
+			<Sfx key={t} at={t} src="tick" vol={0.4} />
 		))}
 		<Sfx at={vo(10.48)} src="beep" vol={0.35} />
 		<Sfx at={17.5} src="whoosh" vol={0.45} />
 		<Sfx at={21.25} src="whoosh" vol={0.4} />
 		<Sfx at={vo(22.08)} src="pop" vol={0.7} />
 		{[0, 0.08, 0.16, 0.24, 0.32, 0.4, 0.5].map((d) => (
-			<Sfx key={d} at={23.35 + d} src="tick" vol={0.5} />
+			<Sfx key={d} at={23.35 + d} src="tick" vol={0.3} />
 		))}
 		<Sfx at={vo(23.55)} src="hit" vol={0.9} />
 		<Sfx at={24.95} src="whoosh" vol={0.4} />
 		{CITIES.map((_, i) => (
-			<Sfx key={i} at={25.6 + i * 0.22} src="tick" vol={0.35} />
+			<Sfx key={i} at={25.6 + i * 0.22} src="tick" vol={0.2} />
 		))}
-		<Sfx at={vo(27.4)} src="pop" vol={0.8} />
-		<Sfx at={29.55} src="whoosh" vol={0.4} />
-		<Sfx at={29.6 + 1.25} src="click" vol={1} />
-		<Sfx at={29.6 + 2.9} src="beep" vol={0.8} />
+		<Sfx at={28.1} src="whoosh" vol={0.3} />
+		<Sfx at={28.15 + 1.25} src="click" vol={0.9} />
+		<Sfx at={28.15 + 2.9} src="beep" vol={0.6} />
 	</>
 );
 
@@ -752,10 +768,10 @@ export const Main: React.FC = () => (
 		<Scene from={23.3} to={25.0}>
 			<Price />
 		</Scene>
-		<Scene from={25.0} to={29.6}>
+		<Scene from={25.0} to={28.15}>
 			<Delivery />
 		</Scene>
-		<Scene from={29.6} to={33}>
+		<Scene from={28.15} to={31.5}>
 			<CTA />
 		</Scene>
 		<SoundDesign />
