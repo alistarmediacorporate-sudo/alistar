@@ -407,8 +407,7 @@ const Features: React.FC = () => {
 			{seg(
 				4,
 				<>
-					<BgVideo src="bg-water.mp4" startSec={0.5} dim={0.1} />
-					<WatchCut height={820} y={760} sweepAt={0.2} />
+					<BgVideo src="bg-water.mp4" startSec={1.2} dim={0} />
 					<Label text="5 BAR" at={0.1} />
 					<div
 						style={{
