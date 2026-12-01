@@ -17,7 +17,7 @@
 | **5.0–9.0** | Soat markazda, matn harflari keng trekingdan yig'iladi. Pastda kichik pill-teg. | *Casio B650. To'liq qora. Original.* | **CASIO B650** · pill: `ALL BLACK` · `ORIGINAL` | 3 ta tick (har so'zga) |
 | **9.0–17.0** | Detal montaji, har 2 s yangi plan: ① displey makro, ② LED yorug'i, ③ sekundomer raqamlari yuguradi, ④ bilaguzuk qulfi "chiq". Har planda chapda kichik ikonka + so'z. | *Retro raqamli displey, LED yoritgich, sekundomer, budilnik va kalendar — barchasi bitta qora uslubda.* | `LED` · `SEKUNDOMER` · `BUDILNIK` · `KALENDAR` (ketma-ket pop) | har pop'da tick, qulfda "click" |
 | **17.0–22.5** | Split-ekran (wipe): chapda kostyum yengi + soat, o'ngda futbolka + soat. Sekin parallax. | *Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.* | **HAR KUNI. HAR JOYDA.** | soft whoosh |
-| **22.5–27.5** | Qora fon, FORTIME logotipi nozik paydo bo'ladi; ostida quti + soat (*agar original quti/hujjat bo'lsa*). | *FORTIME — faqat original soatlar.* | **FORTIME** · pill: `100% ORIGINAL` | riser boshlanadi |
+| **22.5–27.5** | Qora fon, FORTIME logotipi nozik paydo bo'ladi; ostida original Casio qutisi, yo'riqnoma va soat. | *Faqat FORTIME soat do'konida.* | **FORTIME** · pill: `100% ORIGINAL` | riser boshlanadi |
 | **27.5–32.0** NARX | Soat chapga suriladi, o'ngda narx raqamlari hisoblagichdek aylanib **55$** da to'xtaydi. | *Narxi — ellik besh dollar.* | **55$** (eng katta matn, amber) | tick seriyasi → **hit** |
 | **32.0–37.0** YETKAZISH | O'zbekiston xaritasi konturi, shaharlar nuqta-nuqta yonadi (Toshkent → Samarqand → Buxoro → Farg'ona → Nukus…), chiziqlar FORTIME ga bog'lanadi. | *O'zbekistonning istalgan shahriga yetkazib beramiz.* | **BUTUN O'ZBEKISTON BO'YLAB YETKAZIB BERISH** | yengil "ping"lar |
 | **37.0–40.0** CTA | Soat yana markazda, LED yonadi (hook bilan loop). Pastda tugma: "Direct'ga yozing" + kursor bosadi. Logo + @username. | *Hoziroq Direct'ga yozing.* | **DIRECT'GA YOZING** · @fortime_uz *(aniqlashtiring)* | click + Casio **bip** (loop) |
@@ -30,7 +30,7 @@
 > Casio B650. To'liq qora. Original.
 > Retro raqamli displey, LED yoritgich, sekundomer, budilnik va kalendar — barchasi bitta qora uslubda.
 > Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.
-> FORTIME — faqat original soatlar.
+> Faqat FORTIME soat do'konida.
 > Narxi — ellik besh dollar.
 > O'zbekistonning istalgan shahriga yetkazib beramiz.
 > Hoziroq Direct'ga yozing.
