@@ -1,0 +1,75 @@
+# FORTIME — Casio B650 Black | Motion video ssenariysi (≤40 s)
+
+**Format:** 9:16, 1080×1920, 30fps · **Davomiylik:** 38–40 s · **Til:** o'zbek (lotin)
+**Uslub:** premium minimal — qora fon, oq matn, bitta aksent rang: **amber #FFB547** (soatning LED yorug'i rangi)
+**Shrift:** bitta oila — qalin tor grotesk (masalan, *Inter Tight* / *Neue Haas Grotesk*), UPPERCASE kalit so'zlar
+**Musiqa:** sekin dark-minimal beat + soat chiqillashi (tick) ritm sifatida, nutq ostida −24 dB
+**Ovoz:** erkak, past bariton, xotirjam va ishonchli (shoshilmaydi — premium = sokinlik)
+
+---
+
+## Ssenariy
+
+| Vaqt | Vizual (motion) | Ovoz (diktor) | Ekrandagi matn | SFX |
+|---|---|---|---|---|
+| **0.0–2.5** HOOK | To'liq qorong'ilik. Casio "bip" — LED chiroq yonadi, qora displey makro-planda yorishadi. Kamera orqaga chiqadi — qo'l, soat. | *Odamlar avval yuzingizga emas…* | — | Casio **bip** + chiroq "flash" |
+| **2.5–5.0** | Tezkor punch-in: soat 3D aylanadi, qora metall bilaguzukda yorug'lik "sirpanadi" (light sweep). | *…qo'lingizga qarashadi.* | **QO'LINGIZGA** (katta, amber) | whoosh |
+| **5.0–9.0** | Soat markazda, matn harflari keng trekingdan yig'iladi. Pastda kichik pill-teg. | *Casio B650. To'liq qora. Original.* | **CASIO B650** · pill: `ALL BLACK` · `ORIGINAL` | 3 ta tick (har so'zga) |
+| **9.0–17.0** | Detal montaji, har 2 s yangi plan: ① displey makro, ② LED yorug'i, ③ sekundomer raqamlari yuguradi, ④ bilaguzuk qulfi "chiq". Har planda chapda kichik ikonka + so'z. | *Retro raqamli displey, LED yoritgich, sekundomer, budilnik va kalendar — barchasi bitta qora uslubda.* | `LED` · `SEKUNDOMER` · `BUDILNIK` · `KALENDAR` (ketma-ket pop) | har pop'da tick, qulfda "click" |
+| **17.0–22.5** | Split-ekran (wipe): chapda kostyum yengi + soat, o'ngda futbolka + soat. Sekin parallax. | *Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.* | **HAR KUNI. HAR JOYDA.** | soft whoosh |
+| **22.5–27.5** | Qora fon, FORTIME logotipi nozik paydo bo'ladi; ostida quti + soat (*agar original quti/hujjat bo'lsa*). | *FORTIME — faqat original soatlar.* | **FORTIME** · pill: `100% ORIGINAL` | riser boshlanadi |
+| **27.5–32.0** NARX | Soat chapga suriladi, o'ngda narx raqamlari hisoblagichdek aylanib **55$** da to'xtaydi. | *Narxi — ellik besh dollar.* | **55$** (eng katta matn, amber) | tick seriyasi → **hit** |
+| **32.0–37.0** YETKAZISH | O'zbekiston xaritasi konturi, shaharlar nuqta-nuqta yonadi (Toshkent → Samarqand → Buxoro → Farg'ona → Nukus…), chiziqlar FORTIME ga bog'lanadi. | *O'zbekistonning istalgan shahriga yetkazib beramiz.* | **BUTUN O'ZBEKISTON BO'YLAB YETKAZIB BERISH** | yengil "ping"lar |
+| **37.0–40.0** CTA | Soat yana markazda, LED yonadi (hook bilan loop). Pastda tugma: "Direct'ga yozing" + kursor bosadi. Logo + @username. | *Hoziroq Direct'ga yozing.* | **DIRECT'GA YOZING** · @fortime_uz *(aniqlashtiring)* | click + Casio **bip** (loop) |
+
+---
+
+## Diktor matni (ovoz yozish uchun, toza)
+
+> Odamlar avval yuzingizga emas… qo'lingizga qarashadi.
+> Casio B650. To'liq qora. Original.
+> Retro raqamli displey, LED yoritgich, sekundomer, budilnik va kalendar — barchasi bitta qora uslubda.
+> Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.
+> FORTIME — faqat original soatlar.
+> Narxi — ellik besh dollar.
+> O'zbekistonning istalgan shahriga yetkazib beramiz.
+> Hoziroq Direct'ga yozing.
+
+≈ 60 so'z → xotirjam tempda ~34–36 s, qolgan vaqt pauza va logo uchun.
+
+**Talaffuz (TTS uchun):** "B650" → *"Bi olti yuz ellik"*, "55$" → *"ellik besh dollar"*, "LED" → *"el-i-di"*, "FORTIME" → *"for-taym"*.
+
+---
+
+## Hook uchun A/B variantlar (birinchi 2.5 s)
+
+- **A (asosiy):** "Odamlar avval yuzingizga emas… qo'lingizga qarashadi."
+- **B:** "Ellik besh dollarga original Casio? Ha." — narx hook'i, sovuq auditoriyaga reklamada yaxshi ishlaydi.
+- **C:** "Bitta soat — butun obrazni o'zgartiradi."
+
+Reklama kabinetida A va B ni bir xil byudjet bilan 3–4 kun sinang; qaysi biri 3-soniyagacha ko'rishni (hook rate) ko'proq ushlasa, o'shani qoldiring.
+
+---
+
+## Taklifni kuchaytirish (videoga kiritishdan oldin tasdiqlang)
+
+Faqat **haqiqatan bor** bo'lsa qo'shing — soxta "faqat 3 dona qoldi" ishonchni buzadi.
+
+| Element | Variant | Qayerga |
+|---|---|---|
+| Kafolat | "Original bo'lmasa — pulingizni qaytaramiz" yoki "X oy kafolat" | 22.5–27.5 s pill-teg |
+| To'lov | "Qabul qilganda to'lov" (naqd/Click/Payme) — onlayn xaridda eng katta to'siqni olib tashlaydi | 32–37 s xarita ostida kichik qator |
+| Quti | Original quti + hujjat | 22.5 s plan |
+| Yetkazish muddati | "Toshkent — 1 kun, viloyatlar — 2–3 kun" | 32–37 s |
+
+Eng kuchli bitta qo'shimcha — **"Qabul qilganda to'lov"**: 55$ lik onlayn xaridda asosiy qo'rquv "pul ketib, soat kelmasa". Agar shunday ishlasangiz, uni albatta qo'shing.
+
+---
+
+## Texnik eslatmalar (montaj-uslubi bo'yicha)
+
+- Birinchi 1.5 s da harakat bor (LED + bip), 4 s dan uzun statik joy yo'q.
+- Xavfsiz zona: muhim matnni pastki 18% va o'ng 12% ga qo'ymang (IG tugmalari).
+- Audio: −14 LUFS, peak ≤ −1 dBTP; SFX grafikaga kadr-aniqlikda.
+- Oxirgi kadr (LED yonishi) birinchi kadrga mos — loop qayta ko'rishni oshiradi.
+- Soat tasvirlari: o'zingizning real mahsulot suratlari/videolari (oq yoki qora fonda, makro). Casio rasmiy reklama materiallarini ishlatmang.
