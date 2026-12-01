@@ -17,10 +17,10 @@
 | **5.0–9.0** | Soat markazda, matn harflari keng trekingdan yig'iladi. Pastda kichik pill-teg. | *Casio B650. To'liq qora. Original.* | **CASIO B650** · pill: `ALL BLACK` · `ORIGINAL` | 3 ta tick (har so'zga) |
 | **9.0–17.0** | Detal montaji, har 2 s yangi plan: ① displey makro, ② LED yorug'i, ③ sekundomer raqamlari yuguradi, ④ korpusdagi "WATER 5BAR RESIST" yozuviga punch-in + suv tomchisi effekti. Har planda chapda kichik ikonka + so'z. | *Retro raqamli displey, LED yoritgich, sekundomer, budilnik va 5 bar suvdan himoya — barchasi bitta qora uslubda.* | `LED` · `SEKUNDOMER` · `BUDILNIK` · `5 BAR` (ketma-ket pop) | har pop'da tick, qulfda "click" |
 | **17.0–22.5** | Split-ekran (wipe): chapda kostyum yengi + soat, o'ngda futbolka + soat. Sekin parallax. | *Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.* | **HAR KUNI. HAR JOYDA.** | soft whoosh |
-| **22.5–27.5** | **To'q yashil fon**, FORTIME logotipi (oq) nozik paydo bo'ladi → wipe bilan **foto: soat, original Casio qutisi va yo'riqnoma** (sekin parallax: oldinda yo'riqnoma, o'rtada soat, orqada quti). Logo burchakda qoladi. | *Faqat FORTIME soat do'konida.* | **FORTIME** · pill: `100% ORIGINAL` | riser boshlanadi |
-| **27.5–32.0** NARX | To'q yashil fon. Soat (oq fondagi kesik — cutout) chapga suriladi, o'ngda narx raqamlari hisoblagichdek aylanib **55$** da to'xtaydi. | *Narxi — ellik besh dollar.* | **55$** (eng katta matn, amber) | tick seriyasi → **hit** |
+| **22.5–27.5** | **To'q yashil fon**, FORTIME logotipi (oq) nozik paydo bo'ladi → wipe bilan **video IMG_5350, 0.0–3.5 s qismi, 0.5× sekinlashtirilgan** (60fps → silliq slow-motion ≈ 5 s): kamera umumiy plandan soat, original Casio qutisi va yo'riqnomaga tushib keladi. Logo burchakda qoladi. | *Faqat FORTIME soat do'konida.* | **FORTIME** · pill: `100% ORIGINAL` | riser boshlanadi |
+| **27.5–32.0** NARX | Fon: IMG_5350 ning statik oxiri (3.5–8.6 s) — blur + to'q yashil tint 70%. Soat (oq fondagi kesik — cutout) chapga suriladi, o'ngda narx raqamlari hisoblagichdek aylanib **55$** da to'xtaydi. | *Narxi — ellik besh dollar.* | **55$** (eng katta matn, amber) | tick seriyasi → **hit** |
 | **32.0–37.0** YETKAZISH | O'zbekiston xaritasi konturi, shaharlar nuqta-nuqta yonadi (Toshkent → Samarqand → Buxoro → Farg'ona → Nukus…), chiziqlar FORTIME ga bog'lanadi. | *O'zbekistonning istalgan shahriga yetkazib beramiz.* | **BUTUN O'ZBEKISTON BO'YLAB YETKAZIB BERISH** | yengil "ping"lar |
-| **37.0–40.0** CTA | Hook'dagi **qo'l + zamsh yostiqcha fotosi** qaytadi, displey amber yonadi (loop). Pastda to'q yashil tugma "Direct'ga yozing" + kursor bosadi. Oq FORTIME logo + @username. | *Hoziroq Direct'ga yozing.* | **DIRECT'GA YOZING** · @fortime_uz *(aniqlashtiring)* | click + Casio **bip** (loop) |
+| **37.0–40.0** CTA | Hook'dagi **qo'l + zamsh yostiqcha fotosi** qaytadi, displey amber yonadi (loop). Pastda to'q yashil tugma "Direct'ga yozing" + kursor bosadi. Oq FORTIME logo + **@fortime.uz**. | *Hoziroq Direct'ga yozing.* | **DIRECT'GA YOZING** · **@fortime.uz** | click + Casio **bip** (loop) |
 
 ---
 
@@ -72,4 +72,5 @@ Eng kuchli bitta qo'shimcha — **"Qabul qilganda to'lov"**: 55$ lik onlayn xari
 - Xavfsiz zona: muhim matnni pastki 18% va o'ng 12% ga qo'ymang (IG tugmalari).
 - Audio: −14 LUFS, peak ≤ −1 dBTP; SFX grafikaga kadr-aniqlikda.
 - Oxirgi kadr (LED yonishi) birinchi kadrga mos — loop qayta ko'rishni oshiradi.
+- Video IMG_5350: 1072×1904, 60fps, 8.6 s; kamera harakati faqat birinchi ~3.5 s da, qolgani statik. Eksportda 1080×1920 ga masshtablang (kichik crop).
 - Soat tasvirlari: faqat do'konning o'z suratlari — ① qo'l + zamsh yostiqcha (hook va CTA), ② soat + quti + yo'riqnoma (FORTIME sahnasi), ③ oq fondagi soat → fonini olib tashlab cutout (narx sahnasi). Yaxshisi har biridan qisqa jonli video ham oling (2–3 s, sekin harakat). Casio rasmiy reklama materiallarini ishlatmang.
