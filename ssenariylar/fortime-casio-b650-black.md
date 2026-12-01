@@ -19,7 +19,7 @@
 | **17.0–22.5** | Split-ekran (wipe): chapda kostyum yengi + soat, o'ngda futbolka + soat. Sekin parallax. | *Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.* | **HAR KUNI. HAR JOYDA.** | soft whoosh |
 | **22.5–27.5** | **To'q yashil fon**, FORTIME logotipi (oq) nozik paydo bo'ladi → wipe bilan **video IMG_5350, 0.0–3.5 s qismi, 0.5× sekinlashtirilgan** (60fps → silliq slow-motion ≈ 5 s): kamera umumiy plandan soat, original Casio qutisi va yo'riqnomaga tushib keladi. Logo burchakda qoladi. | *Faqat FORTIME soat do'konida.* | **FORTIME** · pill: `100% ORIGINAL` | riser boshlanadi |
 | **27.5–32.0** NARX | Fon: IMG_5350 ning statik oxiri (3.5–8.6 s) — blur + to'q yashil tint 70%. Soat (oq fondagi kesik — cutout) chapga suriladi, o'ngda narx raqamlari hisoblagichdek aylanib **55$** da to'xtaydi. | *Narxi — ellik besh dollar.* | **55$** (eng katta matn, amber) | tick seriyasi → **hit** |
-| **32.0–37.0** YETKAZISH | O'zbekiston xaritasi konturi, shaharlar nuqta-nuqta yonadi (Toshkent → Samarqand → Buxoro → Farg'ona → Nukus…), chiziqlar FORTIME ga bog'lanadi. | *O'zbekistonning istalgan shahriga yetkazib beramiz.* | **BUTUN O'ZBEKISTON BO'YLAB YETKAZIB BERISH** | yengil "ping"lar |
+| **32.0–37.0** YETKAZISH | O'zbekiston xaritasi konturi, shaharlar nuqta-nuqta yonadi (Toshkent → Samarqand → Buxoro → Farg'ona → Nukus…), chiziqlar FORTIME ga bog'lanadi. | *O'zbekistonning istalgan shahriga yetkazib beramiz. To'lov — qo'lingizga olganda.* | **BUTUN O'ZBEKISTON BO'YLAB YETKAZIB BERISH** → so'ng xarita ostida amber-konturli pill pop: `✓ QABUL QILGANDA TO'LOV` | yengil "ping"lar, pill'da "pop" |
 | **37.0–40.0** CTA | Hook'dagi **qo'l + zamsh yostiqcha fotosi** qaytadi, displey amber yonadi (loop). Pastda to'q yashil tugma "Direct'ga yozing" + kursor bosadi. Oq FORTIME logo + **@fortime.uz**. | *Hoziroq Direct'ga yozing.* | **DIRECT'GA YOZING** · **@fortime.uz** | click + Casio **bip** (loop) |
 
 ---
@@ -32,10 +32,10 @@
 > Kostyum bilan ham, futbolka bilan ham — doim to'g'ri tanlov.
 > Faqat FORTIME soat do'konida.
 > Narxi — ellik besh dollar.
-> O'zbekistonning istalgan shahriga yetkazib beramiz.
+> O'zbekistonning istalgan shahriga yetkazib beramiz. To'lov — qo'lingizga olganda.
 > Hoziroq Direct'ga yozing.
 
-≈ 60 so'z → xotirjam tempda ~34–36 s, qolgan vaqt pauza va logo uchun.
+≈ 64 so'z → xotirjam tempda ~34–36 s, qolgan vaqt pauza va logo uchun.
 
 **Talaffuz (TTS uchun):** "B650" → *"Bi olti yuz ellik"*, "55$" → *"ellik besh dollar"*, "LED" → *"el-i-di"*, "5 bar" → *"besh bar"*, "FORTIME" → *"for-taym"*.
 
@@ -58,11 +58,11 @@ Faqat **haqiqatan bor** bo'lsa qo'shing — soxta "faqat 3 dona qoldi" ishonchni
 | Element | Variant | Qayerga |
 |---|---|---|
 | Kafolat | "Original bo'lmasa — pulingizni qaytaramiz" yoki "X oy kafolat" | 22.5–27.5 s pill-teg |
-| To'lov | "Qabul qilganda to'lov" (naqd/Click/Payme) — onlayn xaridda eng katta to'siqni olib tashlaydi | 32–37 s xarita ostida kichik qator |
+| To'lov | "Qabul qilganda to'lov" ✅ (bor — 32–37 s ovozda va pill'da) | 32–37 s |
 | Quti | Original quti + yo'riqnoma ✅ (bor — 22.5 s fotoda ko'rsatilgan) | 22.5 s plan |
 | Yetkazish muddati | "Toshkent — 1 kun, viloyatlar — 2–3 kun" | 32–37 s |
 
-Eng kuchli bitta qo'shimcha — **"Qabul qilganda to'lov"**: 55$ lik onlayn xaridda asosiy qo'rquv "pul ketib, soat kelmasa". Agar shunday ishlasangiz, uni albatta qo'shing.
+**"Qabul qilganda to'lov"** videoga qo'shildi: 55$ lik onlayn xaridda asosiy qo'rquv — "pul ketib, soat kelmasa". "Qo'lingizga olganda" iborasi hook'dagi "qo'lingizga" so'zini takrorlaydi — videoni bir g'oya bilan bog'laydi.
 
 ---
 
